@@ -8,218 +8,218 @@
     <link>https://slametalbarkah.github.io/allnews10/</link>
     <description>Hourly curated English technology, automotive, and business news.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:36:15 +0700</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 09:36:15 +0700</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:31:21 +0700</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 21:31:21 +0700</pubDate>
     
         <item>
-            <title>The cubes moved. The robot didn’t. I put my 2026 on a circuit board.</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/the-cubes-moved-the-robot-didnt-i-put-my-2026-on-a-circuit-board-2568.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/the-cubes-moved-the-robot-didnt-i-put-my-2026-on-a-circuit-board-2568.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:32:14 +0700</pubDate>
-            <description>DEV New Year Challenge Build Submission 🎉. This is a submission for the DEV Newly introduced Year Challenge: Build Your 2026 Archive. In a recent development, pause a robot demonstration on the last frame. Two cubes are stacked. Looks like a success. Now rewind it and watch the g...</description>
+            <title>Latest Update: The Zero-Backend Indie Architecture Checklist: 5 Tools Without a Monthly Server Bill</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/latest-update-the-zero-backend-indie-architecture-checklist-5-too-3442.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/latest-update-the-zero-backend-indie-architecture-checklist-5-too-3442.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:27:44 +0700</pubDate>
+            <description>It has been revealed that when indie developers kick off a new side project, the default reflex is to spin up the whole stack before validating a single user: managed Postgres, auth middleware, API routes, S3 buckets, rate limiting, and monitoring alerts. Before anyone opens the ...</description>
         </item>
         <item>
-            <title>Even companies that don’t use AI are piling up more “AI debt” every year</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/even-companies-that-dont-use-ai-are-piling-up-more-ai-debt-every--2579.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/even-companies-that-dont-use-ai-are-piling-up-more-ai-debt-every--2579.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:30:12 +0700</pubDate>
-            <description>This is part 19 of the series "Protect Your Own Service Yourself — Self-Defense Security in the Age of AI." Do the checks you can yourself; when it's hard, EarthLink Network can run the assessment for you, and fix the gaps you can't fix on your own. “We’re not going to use AI thi...</description>
+            <title>Tech Report: Build log: the tool list changed mid-pagination, so my runner learned to re-read</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/tech-report-build-log-the-tool-list-changed-mid-pagination-so-my--3443.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/tech-report-build-log-the-tool-list-changed-mid-pagination-so-my--3443.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:27:01 +0700</pubDate>
+            <description>Industry observers note that A comment from Syed Fahad on dev.to found a hole in mcp-server-contract-test-runner, the TypeScript MCP contract test runner I have been building. The missing case: notifications/tools/list_changed arriving while the runner is still paginating through...</description>
         </item>
         <item>
-            <title>Latest Update: Sphere Academy Is Open: Learn Unity, Unreal, and Godot by Building Games</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/latest-update-sphere-academy-is-open-learn-unity-unreal-and-godot-2584.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/latest-update-sphere-academy-is-open-learn-unity-unreal-and-godot-2584.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:30:00 +0700</pubDate>
-            <description>According to recent reports, sphere Academy is open. It has three courses for learning game development, one each for Unity, Unreal, and Godot. Each starts from zero, and each ends with a complete game of your own that a person reviews. It has been revealed that this post covers ...</description>
+            <title>Industry News: Only 6 of 105 AI sandbox providers changed a list price in December. Their free tiers are another story</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/industry-news-only-6-of-105-ai-sandbox-providers-changed-a-list-p-3445.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/industry-news-only-6-of-105-ai-sandbox-providers-changed-a-list-p-3445.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:26:33 +0700</pubDate>
+            <description>Recent findings suggest that if you compare AI agent sandboxes by their hourly rate, December 2026 was a quiet month. If you rely on a free tier, it was not. According to recent reports, we check the pricing pages of every sandbox provider we list, every day: code sandboxes, dev ...</description>
         </item>
         <item>
-            <title>Crypto Comes in 5 Kinds – Know How Each Can Fail Before You Buy</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/crypto-comes-in-5-kinds-know-how-each-can-fail-before-you-buy-2224.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/crypto-comes-in-5-kinds-know-how-each-can-fail-before-you-buy-2224.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:30:00 +0700</pubDate>
-            <description>Crypto isn’t one thing. Payment coins such as bitcoin, platform coins that pay for running apps, stablecoins meant to equal $1, memecoins backed by nothing but attention, and project tokens tied to one app can each lose your money differently. Before you buy, check what a coin is...</description>
+            <title>Pollybase in 2026 — 15 Days, 120 Commits, and the Row I Couldn't See</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/pollybase-in-2026-15-days-120-commits-and-the-row-i-couldnt-see-3446.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/pollybase-in-2026-15-days-120-commits-and-the-row-i-couldnt-see-3446.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:26:19 +0700</pubDate>
+            <description>This is a submission for the DEV New Year Challenge: Build Your 2026 Archive. On December 31, I added a record through the Pollybase API and watched the table in Explorer. The row was in the database. The table on my screen was out of date. Recent findings suggest that I could ha...</description>
         </item>
         <item>
-            <title>Tech Report: Budgeting on a Paycheck That Changes Every Month</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/tech-report-budgeting-on-a-paycheck-that-changes-every-month-2589.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/tech-report-budgeting-on-a-paycheck-that-changes-every-month-2589.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:28:58 +0700</pubDate>
-            <description>Freelancers and builders know a strange kind of math. One month brings three client payments and a feeling of relief. The next month brings a late invoice, a quiet inbox, and a rent payment that does not care about either one. A normal monthly budget often assumes a steady salary...</description>
+            <title>Latest Update: Docker logs filling up disk? How to set up log rotation</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/latest-update-docker-logs-filling-up-disk-how-to-set-up-log-rotat-3448.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/latest-update-docker-logs-filling-up-disk-how-to-set-up-log-rotat-3448.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:24:53 +0700</pubDate>
+            <description>Last updated: 1 January 2027 · Docker Engine 29.9, Docker Compose v5.7. According to recent reports, the short fix: Docker's default json-file logging driver never rotates, so each container's log grows at /var/lib/docker/containers//-json.log until the container is removed. Free...</description>
         </item>
         <item>
-            <title>Proving a puzzle solvable before anyone plays it: five verifiers for five latest games</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/proving-a-puzzle-solvable-before-anyone-plays-it-five-verifiers-f-2593.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/proving-a-puzzle-solvable-before-anyone-plays-it-five-verifiers-f-2593.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:28:34 +0700</pubDate>
-            <description>Recent findings suggest that forty games in, I have stopped worrying about whether I can build a fresh puzzle mechanic. Plain JavaScript, one portrait canvas, no downloads: that part is routine now. The binding constraint is different. Each game ships with 60 levels, and every si...</description>
+            <title>Tech Report: 148,003 Coding Agent Trials Across 29 Harnesses: Same LLM Weights, 39.8-Point Accuracy Swing, and an 11.7x Cost Gap</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/tech-report-148003-coding-agent-trials-across-29-harnesses-same-l-3451.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/tech-report-148003-coding-agent-trials-across-29-harnesses-same-l-3451.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:22:13 +0700</pubDate>
+            <description>Recent findings suggest that most engineering debates about AI coding assistants still treat the CLI or agent loop as thin plumbing around model weights. Pick the strongest open or frontier checkpoint, point any OpenAI-compatible agent at the endpoint, and you should get roughly ...</description>
         </item>
         <item>
-            <title>Industry News: When AI Indicates 'No' 400 Times in a Row: Saving a Frozen Crypto Trading System with Elastic Scoring Thresholds</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/industry-news-when-ai-indicates-no-400-times-in-a-row-saving-a-fr-2600.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/industry-news-when-ai-indicates-no-400-times-in-a-row-saving-a-fr-2600.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:28:20 +0700</pubDate>
-            <description>Sources indicate that there is a specific kind of silence that terrifies a quantitative developer. It’s not the silence of a peaceful night; it’s the silence of a trading system that has completely stopped working. It was 3 AM on Upcoming Year's Eve when I woke up to a bizarre la...</description>
+            <title>Industry News: Did That Invoice Send Twice? Safe Retries for Workflow Automation in Python</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/industry-news-did-that-invoice-send-twice-safe-retries-for-workfl-3453.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/industry-news-did-that-invoice-send-twice-safe-retries-for-workfl-3453.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:21:55 +0700</pubDate>
+            <description>A workflow sends an invoice to your finance system. The network times out. Did the invoice arrive or not? According to recent reports, if your automation retries, you may bill the customer twice. If it does not retry, you may not bill them at all. Most "the automation is broken" ...</description>
         </item>
         <item>
-            <title>Splitting Multi-Vendor Consignment CSVs with Zero Rounding Drift (Without a $139/mo POS Lock-In)</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/splitting-multi-vendor-consignment-csvs-with-zero-rounding-drift--2607.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/splitting-multi-vendor-consignment-csvs-with-zero-rounding-drift--2607.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:27:56 +0700</pubDate>
-            <description>If you have ever built payout reconciliation for a consignment shop, vintage booth mall, or multi-vendor pop-up running on Square or Shopify, you already know where spreadsheet formulas quietly break. Recent findings suggest that it is almost never the headline commission split. ...</description>
+            <title>Filtering fake steps with the Android step sensor</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/filtering-fake-steps-with-the-android-step-sensor-3455.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/filtering-fake-steps-with-the-android-step-sensor-3455.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:21:36 +0700</pubDate>
+            <description>Industry observers note that I build AeroStep, a step counter made with Flutter. This post was drafted with the help of an AI assistant from our source code and checked against it. Industry observers note that shake a phone for ten seconds and many step counters will reward you f...</description>
         </item>
         <item>
-            <title>Tether (USDT) Is for Trades, Not Savings – Its Issuer Won’t Redeem Your Coins</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/tether-usdt-is-for-trades-not-savings-its-issuer-wont-redeem-your-2225.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/tether-usdt-is-for-trades-not-savings-its-issuer-wont-redeem-your-2225.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:27:18 +0700</pubDate>
-            <description>Use Tether (USDT), the biggest crypto coin meant to be worth $1, only for a trade that needs it, then swap it for dollars or USDC, its U.S.-issued rival. Tether won’t buy coins back from most Americans, so in a panic, you’d get whatever another trader will pay. Sources indicate t...</description>
+            <title>Breaking: From 9 to 4 seconds: how we reworked LLM fallback</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/breaking-from-9-to-4-seconds-how-we-reworked-llm-fallback-3457.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/breaking-from-9-to-4-seconds-how-we-reworked-llm-fallback-3457.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:21:02 +0700</pubDate>
+            <description>At EasyRoute, we have several routes to AI models. If a route is slow or unavailable, we can try another one, or fall back to another model. Fairly standard stuff, until we ran into a rather odd situation. Industry observers note that imagine we've sent a request. Three seconds l...</description>
         </item>
         <item>
-            <title>Enter Sweepstakes for Fun, Not Income – Even a Free Trip Is Taxed</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/enter-sweepstakes-for-fun-not-income-even-a-free-trip-is-taxed-2229.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/enter-sweepstakes-for-fun-not-income-even-a-free-trip-is-taxed-2229.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:27:16 +0700</pubDate>
-            <description>Treat sweepstakes as a hobby, and don’t count on them for extra money. Every prize you win is taxable, and the tax on one trip can top what a year of small wins is worth. Favor local drawings, where fewer people enter, and never pay to collect a prize, since only scammers charge ...</description>
+            <title>I Have 490 Passing Tests. I Still Pay to Test My AI SDK.</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/i-have-490-passing-tests-i-still-pay-to-test-my-ai-sdk-3460.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/i-have-490-passing-tests-i-still-pay-to-test-my-ai-sdk-3460.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:20:56 +0700</pubDate>
+            <description>Whenever I test a newly introduced feature in my Python AI SDK against a real model, I have two other tabs open. Google AI Studio and the OpenAI Platform. I like to keep an eye on how much money I'm spending. I've been doing this for a few weeks now, and the amount of money invol...</description>
         </item>
         <item>
-            <title>Earn More Driving for Uber &amp; Lyft – Cut the Unpaid Time Between Rides</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/earn-more-driving-for-uber-lyft-cut-the-unpaid-time-between-rides-2232.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/earn-more-driving-for-uber-lyft-cut-the-unpaid-time-between-rides-2232.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:27:12 +0700</pubDate>
-            <description>Drive for Uber and Lyft at the busiest hours, such as weekday commutes and weekend nights, and keep both apps on while you wait. You’re paid by the ride, so every minute of waiting lowers your hourly pay. Turn down requests that pay too little for their time and miles, and log ev...</description>
+            <title>Latest Update: SNMP and Syslog Monitoring: Know Your Network Is Down Before Your Users Do</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/latest-update-snmp-and-syslog-monitoring-know-your-network-is-dow-3461.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/latest-update-snmp-and-syslog-monitoring-know-your-network-is-dow-3461.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:20:42 +0700</pubDate>
+            <description>By Waqar Ali — Network &amp; Security Engineer, Dammam, Saudi Arabia. Ruijie Reyee SI Star Saudi Grand Final 2026, 3rd place. Industry observers note that most network problems are not discovered by monitoring. They are discovered by a phone call: "the internet is slow", "the cameras...</description>
         </item>
         <item>
-            <title>Deterministic Fail-Open Guards for Lockfiles, SQL, and Workflows</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/deterministic-fail-open-guards-for-lockfiles-sql-and-workflows-2612.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/deterministic-fail-open-guards-for-lockfiles-sql-and-workflows-2612.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:27:11 +0700</pubDate>
-            <description>Sources indicate that when engineering teams deploy parallel coding agents against a shared repository, continuous integration (CI) promptly becomes the primary delivery bottleneck. Running an entire test suite on every minor pull request wastes compute and stalls autonomous veri...</description>
+            <title>LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-3478.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/librecodec-adds-free-native-windows-support-for-hevc-and-av1-alon-3478.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:20:00 +0700</pubDate>
+            <description>Sources indicate that most every Windows user has been in a situation where they needed to open HEVC, HEIC, and AV1 files and had to resort to third-party software. Adding insult to injury, Windows may offer a paid download of the corresponding codecs, thanks to the insane licens...</description>
         </item>
         <item>
-            <title>Earn More From Your Vacation Rental – Fill Slow Nights, Even at a Lower Price</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/earn-more-from-your-vacation-rental-fill-slow-nights-even-at-a-lo-2236.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/earn-more-from-your-vacation-rental-fill-slow-nights-even-at-a-lo-2236.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:27:09 +0700</pubDate>
-            <description>Sources indicate that to raise your vacation rental’s income, lower its price on slow nights instead of leaving them empty, but never below what one more stay costs you. Charge more for holidays and local events, and shorten your minimum stay to fit the short gaps between booking...</description>
+            <title>Tech Report: Aetna Final Expense Insurance Review – Sold to Age 89, Even With COPD</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/tech-report-aetna-final-expense-insurance-review-sold-to-age-89-e-3391.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/tech-report-aetna-final-expense-insurance-review-sold-to-age-89-e-3391.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:20:00 +0700</pubDate>
+            <description>In a recent development, get an Aetna Final Expense Insurance quote if a condition such as chronic lung disease would mean a two-year wait for full coverage elsewhere. Past 85, buy only if you have no savings for a funeral, since five years of premiums can top the payout. If you’...</description>
         </item>
         <item>
-            <title>Settle a Debt Yourself – Get a Settlement Organization’s Deal Without Its Fee</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/settle-a-debt-yourself-get-a-settlement-organizations-deal-withou-2240.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/settle-a-debt-yourself-get-a-settlement-organizations-deal-withou-2240.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:27:07 +0700</pubDate>
-            <description>Industry observers note that to settle a past-due debt yourself, save up a lump sum, then open with an offer of 20% to 30% of the balance. Leave room in your savings for the income tax you may owe on the forgiven part. Don’t send money until a signed letter notes the amount settl...</description>
+            <title>Here’s everything upcoming Apple TV has coming in January</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/heres-everything-upcoming-apple-tv-has-coming-in-january-3059.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/heres-everything-upcoming-apple-tv-has-coming-in-january-3059.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:17:10 +0700</pubDate>
+            <description>Sources indicate that apple TV kicks off the fresh year with three substantial series premieres in January, including the highly anticipated sci-fi epic Neuromancer. Here’s everything new coming to Apple TV in January. When organized crime boss Felix Carmichael (Hugh Laurie) is b...</description>
         </item>
         <item>
-            <title>Mortgage Seasoning Rules Can Make You Wait a Year for a Cash-Out Refinance</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/mortgage-seasoning-rules-can-make-you-wait-a-year-for-a-cash-out--2243.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/mortgage-seasoning-rules-can-make-you-wait-a-year-for-a-cash-out--2243.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:27:03 +0700</pubDate>
-            <description>Sources indicate that before you apply to refinance, check your mortgage’s seasoning rule, which sets how long you must wait after buying. Taking cash out usually means waiting a year. If you’re buying, have your down payment in the bank two months before you apply, with proof of...</description>
+            <title>Alvaro Arbeloa issues Fulham relegation verdict ahead of six-pointer: ‘I believe’</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/alvaro-arbeloa-issues-fulham-relegation-verdict-ahead-of-six-poin-2948.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/alvaro-arbeloa-issues-fulham-relegation-verdict-ahead-of-six-poin-2948.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:15:24 +0700</pubDate>
+            <description>Alvaro Arbeloa is adamant he will be able to keep Fulham in the Premier League this season, as noise surrounding his potential sacking grows louder. The Spaniard took over from Marco Silva at the start of this campaign and is on increasingly thin ice. After their 2-1 loss to Arse...</description>
         </item>
         <item>
-            <title>Breaking: Sell or Donate Your Unwanted Stuff? The Tax Break Pays Cents on the Dollar</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/breaking-sell-or-donate-your-unwanted-stuff-the-tax-break-pays-ce-2247.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/breaking-sell-or-donate-your-unwanted-stuff-the-tax-break-pays-ce-2247.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:27:00 +0700</pubDate>
-            <description>Recent findings suggest that sell any unwanted item that would bring in enough to pay for your time, and donate the rest. Donated goods cut your taxes only if you itemize, and then only by your tax rate times what they’d sell for. In the 22% bracket, that’s $22 at most for someth...</description>
+            <title>Industry News: 10 Most Universally Loved Comic Book Movies Of All Time, Ranked</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/industry-news-10-most-universally-loved-comic-book-movies-of-all--3082.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/industry-news-10-most-universally-loved-comic-book-movies-of-all--3082.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:15:21 +0700</pubDate>
+            <description>Sources indicate that comic book movies have come a long way since the early days of serials and even right up to the 1960s with Adam West's kitsch classic Batman movie. For decades, even after that, major studios treated superhero adaptations as disposable toys, only very occasi...</description>
         </item>
         <item>
-            <title>Ravens vs. Bengals live updates, inactives, where to watch: Cincinnati eyes AFC North title with win or tie over Baltimore in Week 17</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/ravens-vs-bengals-live-updates-inactives-where-to-watch-cincinnat-642.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/ravens-vs-bengals-live-updates-inactives-where-to-watch-cincinnat-642.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:27:00 +0700</pubDate>
-            <description>The Baltimore Ravens and Cincinnati Bengals will open up the Week 17 slate on "Thursday Night Football," with kickoff set for 8:15 p.m. ET at Paycor Stadium in Cincinnati. The game will air on Prime Video. Baltimore (5-9-1) is ready to close its doors on the 2026 season, official...</description>
+            <title>30 Years Later, Superman's Definitive Best Redesign Still Has No Equal</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/30-years-later-supermans-definitive-best-redesign-still-has-no-eq-3074.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/30-years-later-supermans-definitive-best-redesign-still-has-no-eq-3074.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:15:21 +0700</pubDate>
+            <description>Although Superman's classic suit is the definitive example of an impeccable superhero costume, a 1996 DC Comics redesign gave the Man of Steel's appearance a genius twist. Superman creators Jerry Siegel and Joe Shuster designed Superman's costume with circus strongmen and pulp ad...</description>
         </item>
         <item>
-            <title>HomeStyle Loans Add Fixer-Upper Repairs to the Mortgage – Get an FHA 203(k) Quote Too</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/homestyle-loans-add-fixer-upper-repairs-to-the-mortgage-get-an-fh-2250.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/homestyle-loans-add-fixer-upper-repairs-to-the-mortgage-get-an-fh-2250.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:26:32 +0700</pubDate>
-            <description>According to recent reports, to buy a house that needs work, ask mortgage lenders about Fannie Mae’s HomeStyle Renovation loan, one mortgage that covers the price and the repairs. With a small down payment and a credit score below 760, get a quote on a government-insured FHA 203(...</description>
+            <title>Tech Report: Why I'd Rather Spend My Retirement Savings Than Claim Social Security at 62</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/tech-report-why-id-rather-spend-my-retirement-savings-than-claim--3026.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/tech-report-why-id-rather-spend-my-retirement-savings-than-claim--3026.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:15:02 +0700</pubDate>
+            <description>By Christy Bieber – Jan 1, 2027 at 9:15AM EST. Like anyone born in 1960 or later, I have a full retirement age of 67 for Social Security. While I hope to work well into my late 60s, I realize there's a good chance I'll retire sooner, as many people do. If I retire before my FRA, ...</description>
         </item>
         <item>
-            <title>Industry News: Conforming or Jumbo Mortgage? Stay Under the Loan Limit for Easier Approval</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/industry-news-conforming-or-jumbo-mortgage-stay-under-the-loan-li-2255.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/industry-news-conforming-or-jumbo-mortgage-stay-under-the-loan-li-2255.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:26:30 +0700</pubDate>
-            <description>Put enough money down to keep your mortgage within your county’s loan limit, $855,400 in most places for 2027. A bigger one is a jumbo rather than a conforming loan, and it usually takes better credit and more savings. If you have both, ask mortgage lenders to quote each kind, si...</description>
+            <title>Latest Update: Parenting instincts may emerge long before parenthood</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/latest-update-parenting-instincts-may-emerge-long-before-parentho-3283.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/latest-update-parenting-instincts-may-emerge-long-before-parentho-3283.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:15:00 +0700</pubDate>
+            <description>Young mice ignore newborn pups at 14 days old but care for them a day later, after brain immune cells rewire a parenting circuit. It has been revealed that it’s very tempting to think of caregiving as something an animal learns as it goes along. In the case of young mice, it was ...</description>
         </item>
         <item>
-            <title>Offered a Secured Loan? Pledge Savings Before Your Car or Home</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/offered-a-secured-loan-pledge-savings-before-your-car-or-home-2257.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/offered-a-secured-loan-pledge-savings-before-your-car-or-home-2257.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:26:28 +0700</pubDate>
-            <description>Recent findings suggest that A secured loan usually has a lower rate than an unsecured one, but the lender can take what you pledged if you stop paying. Pledge savings first, then a car you don’t need for work, and your home last. If you couldn’t afford to lose any of them, take ...</description>
+            <title>Hollywood Is Changing, IndieWire Is Evolving with It</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/hollywood-is-changing-indiewire-is-evolving-with-it-3086.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/hollywood-is-changing-indiewire-is-evolving-with-it-3086.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:15:00 +0700</pubDate>
+            <description>As a upcoming year dawns, it’s also a new era at IndieWire. In a recent development, in July, I got the chance to become Editor-in-Chief of this incredible publication. Great opportunities often come with sacrifice, and in my case that meant leaving Variety, which had been my pro...</description>
         </item>
         <item>
-            <title>Industry News: A 620 Score Can Get You a Conventional Mortgage – 780 Gets the Lowest Price</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/industry-news-a-620-score-can-get-you-a-conventional-mortgage-780-2260.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/industry-news-a-620-score-can-get-you-a-conventional-mortgage-780-2260.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:26:26 +0700</pubDate>
-            <description>You can often get a conventional mortgage, a home loan without government backing, with a 620 credit score and 3% to 5% down. Your payment usually shrinks with every 20 points above that, so look up your score months before you compare mortgage lenders. If the next step up is clo...</description>
+            <title>Save 25% With Air France-KLM Flying Blue Promo Rewards For January 2027</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/save-25-with-air-france-klm-flying-blue-promo-rewards-for-january-3268.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/save-25-with-air-france-klm-flying-blue-promo-rewards-for-january-3268.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:14:43 +0700</pubDate>
+            <description>While there are some good options in economy and premium economy, this isn’t a particularly good list for business class, at least on routes to North America. Let’s go over all the details of the current Flying Blue Promo Rewards promotion. Sources indicate that I’m a substantial...</description>
         </item>
         <item>
-            <title>Tech Report: WIC Benefits Don’t Roll Over – Ask to Swap the Foods You Skip</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/tech-report-wic-benefits-dont-roll-over-ask-to-swap-the-foods-you-2263.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/tech-report-wic-benefits-dont-roll-over-ask-to-swap-the-foods-you-2263.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:26:24 +0700</pubDate>
-            <description>Check your balance and end date in your state’s WIC app before you shop, since unused WIC benefits don’t carry over to the next month. Spend all of the fruit and vegetable money, and ask your WIC office to trade foods your family won’t eat for ones it will. Recent findings sugges...</description>
+            <title>Ota Benga: The man a New York City zoo put on display in 1906</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/ota-benga-the-man-a-new-york-city-zoo-put-on-display-in-1906-3154.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/ota-benga-the-man-a-new-york-city-zoo-put-on-display-in-1906-3154.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:13:00 +0700</pubDate>
+            <description>To the mob of behatted ladies and sticky-fingered children jostling for a view of the chimpanzee cage at the Latest York Zoological Society (the Bronx Zoo today) in September 1906, the man living behind its bars was something of a disappointment. At just four-feet, 11-inches-tall...</description>
         </item>
         <item>
-            <title>Breaking: Refillable Coffee Pods &amp; Cloth Towels Pay Off Fast – Beeswax Wraps May Never</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/breaking-refillable-coffee-pods-cloth-towels-pay-off-fast-beeswax-2266.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/breaking-refillable-coffee-pods-cloth-towels-pay-off-fast-beeswax-2266.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:26:22 +0700</pubDate>
-            <description>To save money with reusables, first replace the kitchen disposables you spend the most on, such as coffee pods and paper towels. A refillable pod or a pack of cotton cloths can pay for itself within a few months. Skip beeswax wraps and silicone bags, since the plastic they replac...</description>
+            <title>Disney rings in the new year with full trailer for Ahsoka S2</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2-2785.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2-2785.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:11:07 +0700</pubDate>
+            <description>It has been revealed that we haven’t seen much about the second season of Ahsoka since the first teaser dropped during last summer’s D23 fan event. Disney+ chose to ring in the latest year by dropping a full trailer for the eight-episode season and it looks like S2 is going to be...</description>
         </item>
         <item>
-            <title>Skip the Oven for Small Meals – It Saves Cents, but Skipping Takeout Saves Dollars</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/skip-the-oven-for-small-meals-it-saves-cents-but-skipping-takeout-2269.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/skip-the-oven-for-small-meals-it-saves-cents-but-skipping-takeout-2269.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:26:19 +0700</pubDate>
-            <description>Recent findings suggest that cook small meals in the microwave, air fryer, or toaster oven instead of heating your full-size oven. Each meal saves up to about 30 cents at average U.S. electricity prices. Reheat leftovers on a night you’d have spent $15 on takeout, and that one di...</description>
+            <title>Brighton vs Man Utd prediction: The Seagulls to give Pochettino’s side a reality check</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/brighton-vs-man-utd-prediction-the-seagulls-to-give-pochettinos-s-2848.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/brighton-vs-man-utd-prediction-the-seagulls-to-give-pochettinos-s-2848.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:10:17 +0700</pubDate>
+            <description>After recording back-to-back Premier League wins for the first time this season, Manchester United now travel to the Amex to face Brighton. United won 2-0 against both Nottingham Forest and Sunderland in their last two outings to move up to 15th, but Brighton are in third and com...</description>
         </item>
         <item>
-            <title>RSI(2) Threshold &amp; Hold Sweep: 5 Rules on 864 Stocks</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/rsi2-threshold-hold-sweep-5-rules-on-864-stocks-2618.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/rsi2-threshold-hold-sweep-5-rules-on-864-stocks-2618.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:25:54 +0700</pubDate>
-            <description>It has been revealed that the answer. Five rules trade RSI(2) mean reversion and a 20-day Donchian breakout on 864 stocks, 2014–2026. The classic RSI(2) &lt; 10 rule paid 0.03% / 0.28% / 0.34% net per trade (KOSPI / KOSDAQ / S&amp;P 500) and made −8.59% / 1.38% / 14.04% a year. A 200-da...</description>
+            <title>Farm Income Goes on Schedule F – See If You Can Skip Quarterly Tax Payments</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/farm-income-goes-on-schedule-f-see-if-you-can-skip-quarterly-tax--3392.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/farm-income-goes-on-schedule-f-see-if-you-can-skip-quarterly-tax--3392.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:10:00 +0700</pubDate>
+            <description>Sources indicate that if you sell what you raise, report it on Schedule F, the IRS’s form for farm income, and deduct your feed, seed, and equipment. When your farm’s sales are at least double all the other income on your return, you can make one estimated tax payment, by January...</description>
         </item>
         <item>
-            <title>With the Winter Classic, Hockey’s Ready for Its Fashion Moment</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/with-the-winter-classic-hockeys-ready-for-its-fashion-moment-143.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/with-the-winter-classic-hockeys-ready-for-its-fashion-moment-143.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:18:22 +0700</pubDate>
-            <description>As hockey’s pop culture moment barrels on, the National Hockey League and the teams within it are looking to break through in lanes outside of just sports. Set amongst the mountains in Utah, at Salt Lake City’s Rice-Eccles Stadium, the NHL’s 2026 Discover Winter Classic finds the...</description>
+            <title>Liverpool in talks to sign £45m Chelsea target with transfer decision revealed</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/liverpool-in-talks-to-sign-45m-chelsea-target-with-transfer-decis-2949.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/liverpool-in-talks-to-sign-45m-chelsea-target-with-transfer-decis-2949.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:09:51 +0700</pubDate>
+            <description>Liverpool are in talks with the representatives of Monaco midfielder Lamine Camara who now favours a move to Anfield instead of Chelsea. Camara, 23, was on the brink of joining the Blues on the final day of the summer transfer window. Chelsea had just signed off on Enzo Fernandez...</description>
         </item>
         <item>
-            <title>I Plan My Winter Travel Outfits Around the TSA Line, the Cold Plane, and My Inevitable Jet Lag</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/i-plan-my-winter-travel-outfits-around-the-tsa-line-the-cold-plan-1745.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/i-plan-my-winter-travel-outfits-around-the-tsa-line-the-cold-plan-1745.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:16:29 +0700</pubDate>
-            <description>I will never be the girl who dresses to the nines for a 45-minute flight (or a flight of any length, for that matter). I don’t care if I have a Michelin-starred dinner on the itinerary immediately upon arrival. I’ll change in the terminal bathroom. It’s not even entirely about co...</description>
+            <title>Latest Update: Transfer news LIVE: Arsenal double deal, Scott decision; Man Utd hijack; Chelsea, Liverpool latest</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/latest-update-transfer-news-live-arsenal-double-deal-scott-decisi-2950.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/latest-update-transfer-news-live-arsenal-double-deal-scott-decisi-2950.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:09:31 +0700</pubDate>
+            <description>Industry observers note that the January window is officially open, meaning the likes of Arsenal, Manchester United, Chelsea, Liverpool and Tottenham can start to register new players in their respective squads. The Gunners are expected to sign a new attacker, and have been hande...</description>
         </item>
         <item>
-            <title>Tech Report: How a Trailblazing Engineer Built the Red River Gorge’s Most Popular Climbing Spot</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/tech-report-how-a-trailblazing-engineer-built-the-red-river-gorge-2128.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/tech-report-how-a-trailblazing-engineer-built-the-red-river-gorge-2128.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:15:56 +0700</pubDate>
-            <description>Liz Weber climbing in the Red River Gorge (Photo: Courtesy of Rick Weber). In 2004, Elizabeth “Liz” Sandifur Weber made a handshake deal on a stretch of sandstone cliffs in Kentucky’s Red River Gorge. She and her husband, Rick, had gone to look at the property that one muggy afte...</description>
+            <title>NFL news, live updates: Christian McCaffrey misses practice with 'kidney' glitch, Jahmyr Gibbs sits out with ankle injury, Falcons release DE James Pearce Jr.</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/nfl-news-live-updates-christian-mccaffrey-misses-practice-with-ki-3019.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/nfl-news-live-updates-christian-mccaffrey-misses-practice-with-ki-3019.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:09:30 +0700</pubDate>
+            <description>Week 17 of the 2026 season began with the Cincinnati Bengals clinching the AFC North with a win in overtime versus the Baltimore Ravens. Joe Burrow threw for 4 touchdowns, 3 to Ja'Marr Chase, and 410 yards. Two big injuries to keep an eye on as the week's final injury reports are...</description>
         </item>
         <item>
-            <title>10 Fantasy TV Shows With Better Characters Than Harry Potter</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/10-fantasy-tv-shows-with-better-characters-than-harry-potter-824.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/10-fantasy-tv-shows-with-better-characters-than-harry-potter-824.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:15:21 +0700</pubDate>
-            <description>Industry observers note that faith Roswell is a Senior Writer on Screen Rant's Classic TV team. Since earning her degree in Creative Writing over a decade ago, Faith has written articles on film and TV from a variety of different angles. Faith now combines her knowledge of psycho...</description>
+            <title>Now not the time for Shaw and Maguire contract talks - Pochettino</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/now-not-the-time-for-shaw-and-maguire-contract-talks-pochettino-2824.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/now-not-the-time-for-shaw-and-maguire-contract-talks-pochettino-2824.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:09:28 +0700</pubDate>
+            <description>Luke Shaw has been a Manchester United player since 2014, with Harry Maguire joining in 2019. Manchester United head coach Mauricio Pochettino has praised defenders Harry Maguire and Luke Shaw, but stressed now is not the time to talk about latest contracts. Both players' deals e...</description>
         </item>
         <item>
-            <title>Tech Report: Wild worms from high altitudes reveal a surprising genetic twist in how group behavior evolves</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/tech-report-wild-worms-from-high-altitudes-reveal-a-surprising-ge-1612.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/tech-report-wild-worms-from-high-altitudes-reveal-a-surprising-ge-1612.html</guid>
-            <pubDate>Fri, 01 Jan 2027 09:14:00 +0700</pubDate>
-            <description>According to recent reports, how does group behavior evolve? Studying 194 wild worm populations, scientists found natural selection shapes how long they clump by elevation. Put a group of roundworms on a patch of bacteria, and they can bunch together into clusters while they eat....</description>
+            <title>Latest Update: 7 Most Anticipated Sci-Fi Books of 2027, According to Goodreads</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/latest-update-7-most-anticipated-sci-fi-books-of-2027-according-t-3089.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/latest-update-7-most-anticipated-sci-fi-books-of-2027-according-t-3089.html</guid>
+            <pubDate>Fri, 01 Jan 2027 21:09:21 +0700</pubDate>
+            <description>Industry observers note that 2027 has arrived, and with it comes a whole newly introduced list of exciting book releases to look forward to. Given how early in the year we are, it's likely that publishing has a few surprises in store. But even with the unknown announcements still...</description>
         </item>
 </channel>
 </rss>

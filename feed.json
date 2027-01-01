@@ -1,0 +1,368 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Global News Desk - English JSON Feed",
+  "home_page_url": "https://slametalbarkah.github.io/allnews10/",
+  "feed_url": "https://slametalbarkah.github.io/allnews10/feed.json",
+  "items": [
+    {
+      "id": "2568",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/the-cubes-moved-the-robot-didnt-i-put-my-2026-on-a-circuit-board-2568.html",
+      "title": "The cubes moved. The robot didn’t. I put my 2026 on a circuit board.",
+      "content_text": "DEV New Year Challenge Build Submission 🎉. This is a submission for the DEV Newly introduced Year Challenge: Build Your 2026 Archive. In a recent development, pause a robot demonstration on the last frame. Two cubes are stacked. Looks like a success. Now rewind it and watch the gripper. In some recordings from a public stacking dataset, a person moved the cubes while the arm stayed still. If I use those frames to teach a robot, the action paired with a perfectly stacked tower might be doing noth",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbn8stavu4ycaw5ulcler.png",
+      "date_published": "2027-01-01T09:32:14+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "2579",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/even-companies-that-dont-use-ai-are-piling-up-more-ai-debt-every--2579.html",
+      "title": "Even companies that don’t use AI are piling up more “AI debt” every year",
+      "content_text": "This is part 19 of the series \"Protect Your Own Service Yourself — Self-Defense Security in the Age of AI.\" Do the checks you can yourself; when it's hard, EarthLink Network can run the assessment for you, and fix the gaps you can't fix on your own. “We’re not going to use AI this year, either.”. Can you get the people who attack your website to agree to that? It has been revealed that happy New Year. Sorry to start the year on such a cheerful note. I sometimes think the people who are going to ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fraw.githubusercontent.com%2FEarthLinkNetwork%2Fblog_public%2Fmain%2Fimages%2Fsec-019%2Fhero-devto-en.png",
+      "date_published": "2027-01-01T09:30:12+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "2584",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/latest-update-sphere-academy-is-open-learn-unity-unreal-and-godot-2584.html",
+      "title": "Latest Update: Sphere Academy Is Open: Learn Unity, Unreal, and Godot by Building Games",
+      "content_text": "According to recent reports, sphere Academy is open. It has three courses for learning game development, one each for Unity, Unreal, and Godot. Each starts from zero, and each ends with a complete game of your own that a person reviews. It has been revealed that this post covers what is in the courses, how the lessons work, what they cost, and who they do not suit. You can also try a demo lesson before you decide anything. In a recent development, many beginners watch tutorial after tutorial and",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fu44tq2sqewuulaqsu58g.jpg",
+      "date_published": "2027-01-01T09:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2224",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/crypto-comes-in-5-kinds-know-how-each-can-fail-before-you-buy-2224.html",
+      "title": "Crypto Comes in 5 Kinds – Know How Each Can Fail Before You Buy",
+      "content_text": "Crypto isn’t one thing. Payment coins such as bitcoin, platform coins that pay for running apps, stablecoins meant to equal $1, memecoins backed by nothing but attention, and project tokens tied to one app can each lose your money differently. Before you buy, check what a coin is used for and who problems it. It has been revealed that on a crypto exchange, a coin backed by cash and a coin backed by a joke look the same. Each gets a price, a chart, and a Buy button, in a list that can run to hund",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/cryptocurrency-types-five-failing-gold-coins.webp",
+      "date_published": "2027-01-01T09:30:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2589",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/tech-report-budgeting-on-a-paycheck-that-changes-every-month-2589.html",
+      "title": "Tech Report: Budgeting on a Paycheck That Changes Every Month",
+      "content_text": "Freelancers and builders know a strange kind of math. One month brings three client payments and a feeling of relief. The next month brings a late invoice, a quiet inbox, and a rent payment that does not care about either one. A normal monthly budget often assumes a steady salary, so it breaks the first time income dips. The answer is not a stricter spreadsheet. The answer is a budget built for uneven pay, with clear rules for lean months and clear rules for strong months. Sources indicate that ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flbatctfrcksdgqz5rw9j.png",
+      "date_published": "2027-01-01T09:28:58+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2593",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/proving-a-puzzle-solvable-before-anyone-plays-it-five-verifiers-f-2593.html",
+      "title": "Proving a puzzle solvable before anyone plays it: five verifiers for five latest games",
+      "content_text": "Recent findings suggest that forty games in, I have stopped worrying about whether I can build a fresh puzzle mechanic. Plain JavaScript, one portrait canvas, no downloads: that part is routine now. The binding constraint is different. Each game ships with 60 levels, and every single level has to be provably solvable before anyone plays it, and provably not trivial either. A level that cannot be finished is a bug a player finds for you. A level that solves itself in one tap is worse, because nob",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ffxyvr6imlzc5lhmi7bfp.png",
+      "date_published": "2027-01-01T09:28:34+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2600",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/industry-news-when-ai-indicates-no-400-times-in-a-row-saving-a-fr-2600.html",
+      "title": "Industry News: When AI Indicates 'No' 400 Times in a Row: Saving a Frozen Crypto Trading System with Elastic Scoring Thresholds",
+      "content_text": "Sources indicate that there is a specific kind of silence that terrifies a quantitative developer. It’s not the silence of a peaceful night; it’s the silence of a trading system that has completely stopped working. It was 3 AM on Upcoming Year's Eve when I woke up to a bizarre lack of push notifications. My phone, usually buzzing with trade execution alerts, was dead silent. I opened the monitoring dashboard and my heart sank: zero trades executed for the last 48 hours. The AI had simply decided",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fllrxgmep5azfjbqtww7g.png",
+      "date_published": "2027-01-01T09:28:20+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "2607",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/splitting-multi-vendor-consignment-csvs-with-zero-rounding-drift--2607.html",
+      "title": "Splitting Multi-Vendor Consignment CSVs with Zero Rounding Drift (Without a $139/mo POS Lock-In)",
+      "content_text": "If you have ever built payout reconciliation for a consignment shop, vintage booth mall, or multi-vendor pop-up running on Square or Shopify, you already know where spreadsheet formulas quietly break. Recent findings suggest that it is almost never the headline commission split. It is the stack of edge cases underneath:. Recent findings suggest that most consignment stores get pushed into replacing their entire POS hardware stack with dedicated vertical platforms like ConsignCloud ($139-$189/mo)",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fus6ugd8jp45qri94fann.png",
+      "date_published": "2027-01-01T09:27:56+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2225",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/tether-usdt-is-for-trades-not-savings-its-issuer-wont-redeem-your-2225.html",
+      "title": "Tether (USDT) Is for Trades, Not Savings – Its Issuer Won’t Redeem Your Coins",
+      "content_text": "Use Tether (USDT), the biggest crypto coin meant to be worth $1, only for a trade that needs it, then swap it for dollars or USDC, its U.S.-issued rival. Tether won’t buy coins back from most Americans, so in a panic, you’d get whatever another trader will pay. Sources indicate that in May 2022, the stablecoin USDT, a crypto coin built to stay at $1, dropped to 95 cents after a rival called TerraUSD collapsed. The price recovered, but holders pulled out more than $10 billion within weeks, and an",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/tether-no-refunds-sign-service-window-hand-coin.webp",
+      "date_published": "2027-01-01T09:27:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2229",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/enter-sweepstakes-for-fun-not-income-even-a-free-trip-is-taxed-2229.html",
+      "title": "Enter Sweepstakes for Fun, Not Income – Even a Free Trip Is Taxed",
+      "content_text": "Treat sweepstakes as a hobby, and don’t count on them for extra money. Every prize you win is taxable, and the tax on one trip can top what a year of small wins is worth. Favor local drawings, where fewer people enter, and never pay to collect a prize, since only scammers charge for one. The woman who won HGTV’s $1.3 million Smart Home giveaway in 2026 entered twice a day for all 60 days. Out of more than 75 million entries, her 120 gave her odds of about 1 in 625,000. Industry observers note th",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/sweepstakes-prize-suitcase-gift-bow-tax-tag.webp",
+      "date_published": "2027-01-01T09:27:16+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2232",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/earn-more-driving-for-uber-lyft-cut-the-unpaid-time-between-rides-2232.html",
+      "title": "Earn More Driving for Uber & Lyft – Cut the Unpaid Time Between Rides",
+      "content_text": "Drive for Uber and Lyft at the busiest hours, such as weekday commutes and weekend nights, and keep both apps on while you wait. You’re paid by the ride, so every minute of waiting lowers your hourly pay. Turn down requests that pay too little for their time and miles, and log every mile for your taxes. Recent findings suggest that uber drivers with 2,500 trips behind them earned 14% more an hour than those with fewer than 100, according to 2019 Stanford research. Experience had taught them when",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/rideshare-driver-empty-back-seat-rearview-mirror.webp",
+      "date_published": "2027-01-01T09:27:12+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2612",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/deterministic-fail-open-guards-for-lockfiles-sql-and-workflows-2612.html",
+      "title": "Deterministic Fail-Open Guards for Lockfiles, SQL, and Workflows",
+      "content_text": "Sources indicate that when engineering teams deploy parallel coding agents against a shared repository, continuous integration (CI) promptly becomes the primary delivery bottleneck. Running an entire test suite on every minor pull request wastes compute and stalls autonomous verification loops. Yet the opposite failure mode—skipping a critical test because a selective runner misjudged the blast radius of a diff—is far worse. AnvilCI solves this tension through AST-driven, fail-open Test Impact A",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Finjrwlw1jfp0pmc7nhbb.png",
+      "date_published": "2027-01-01T09:27:11+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2236",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/earn-more-from-your-vacation-rental-fill-slow-nights-even-at-a-lo-2236.html",
+      "title": "Earn More From Your Vacation Rental – Fill Slow Nights, Even at a Lower Price",
+      "content_text": "Sources indicate that to raise your vacation rental’s income, lower its price on slow nights instead of leaving them empty, but never below what one more stay costs you. Charge more for holidays and local events, and shorten your minimum stay to fit the short gaps between bookings. When Airbnb hosts let the site adjust their prices to demand, their average nightly rate fell 5.7%, but they booked more nights and took in 8.6% more a day. That’s from a 2021 study in Marketing Science of mostly mass",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/vacation-rental-moon-price-tag-cabin-night.webp",
+      "date_published": "2027-01-01T09:27:09+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2240",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/settle-a-debt-yourself-get-a-settlement-organizations-deal-withou-2240.html",
+      "title": "Settle a Debt Yourself – Get a Settlement Organization’s Deal Without Its Fee",
+      "content_text": "Industry observers note that to settle a past-due debt yourself, save up a lump sum, then open with an offer of 20% to 30% of the balance. Leave room in your savings for the income tax you may owe on the forgiven part. Don’t send money until a signed letter notes the amount settles the debt in full. Most card issuers that work with debt settlement companies told the Consumer Financial Protection Bureau they give the same discount to people who call on their own. Hiring a organization typically c",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/debt-settlement-woman-shaking-hands-giant-credit-card.webp",
+      "date_published": "2027-01-01T09:27:07+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2243",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/mortgage-seasoning-rules-can-make-you-wait-a-year-for-a-cash-out--2243.html",
+      "title": "Mortgage Seasoning Rules Can Make You Wait a Year for a Cash-Out Refinance",
+      "content_text": "Sources indicate that before you apply to refinance, check your mortgage’s seasoning rule, which sets how long you must wait after buying. Taking cash out usually means waiting a year. If you’re buying, have your down payment in the bank two months before you apply, with proof of where any large deposit came from. A refinance can be turned down on timing alone, even with great credit. Lenders expect a wait, called seasoning, after a home purchase, a large deposit, or a foreclosure. A cash-out re",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/mortgage-seasoning-hourglass-house-over-cash.webp",
+      "date_published": "2027-01-01T09:27:03+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2247",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/breaking-sell-or-donate-your-unwanted-stuff-the-tax-break-pays-ce-2247.html",
+      "title": "Breaking: Sell or Donate Your Unwanted Stuff? The Tax Break Pays Cents on the Dollar",
+      "content_text": "Recent findings suggest that sell any unwanted item that would bring in enough to pay for your time, and donate the rest. Donated goods cut your taxes only if you itemize, and then only by your tax rate times what they’d sell for. In the 22% bracket, that’s $22 at most for something worth $100. In an IRS example, a coat bought for $300 would sell for $50 at a thrift store, so donating it earns only a $50 deduction. At a 22% federal tax rate, that saves at most $11, compared with up to $50 from s",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/sell-or-donate-boxes-cash-and-coins.webp",
+      "date_published": "2027-01-01T09:27:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "642",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/ravens-vs-bengals-live-updates-inactives-where-to-watch-cincinnat-642.html",
+      "title": "Ravens vs. Bengals live updates, inactives, where to watch: Cincinnati eyes AFC North title with win or tie over Baltimore in Week 17",
+      "content_text": "The Baltimore Ravens and Cincinnati Bengals will open up the Week 17 slate on \"Thursday Night Football,\" with kickoff set for 8:15 p.m. ET at Paycor Stadium in Cincinnati. The game will air on Prime Video. Baltimore (5-9-1) is ready to close its doors on the 2026 season, officially out of playoff contention with head coach Jesse Minter acknowledging earlier this week that Lamar Jackson won't return to close out the season. Still, the Ravens do have divisional pride on the line this week. Fantasy",
+      "image": "https://s.yimg.com/lo/mysterio/api/82f0c0cf66e35ac83eb318c3bebdc714ef7144cbf57d9296537de59370cc1d2d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F31a1334d-eae3-4586-8259-0384d958c5f1",
+      "date_published": "2027-01-01T09:27:00+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "2250",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/homestyle-loans-add-fixer-upper-repairs-to-the-mortgage-get-an-fh-2250.html",
+      "title": "HomeStyle Loans Add Fixer-Upper Repairs to the Mortgage – Get an FHA 203(k) Quote Too",
+      "content_text": "According to recent reports, to buy a house that needs work, ask mortgage lenders about Fannie Mae’s HomeStyle Renovation loan, one mortgage that covers the price and the repairs. With a small down payment and a credit score below 760, get a quote on a government-insured FHA 203(k) loan too, since it does the same and may start with a lower payment. Recent findings suggest that buy a $300,000 house that needs a $60,000 roof and kitchen, and an ordinary mortgage covers only the house. The repairs",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/homestyle-renovation-loan-house-tools-mortgage-toolbox.webp",
+      "date_published": "2027-01-01T09:26:32+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2255",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/industry-news-conforming-or-jumbo-mortgage-stay-under-the-loan-li-2255.html",
+      "title": "Industry News: Conforming or Jumbo Mortgage? Stay Under the Loan Limit for Easier Approval",
+      "content_text": "Put enough money down to keep your mortgage within your county’s loan limit, $855,400 in most places for 2027. A bigger one is a jumbo rather than a conforming loan, and it usually takes better credit and more savings. If you have both, ask mortgage lenders to quote each kind, since a jumbo’s rate may be no higher. According to recent reports, the size of your loan, not the home’s price, decides whether you need a jumbo mortgage, which is harder to get. In most of the country, jumbos start above",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/conforming-loan-limit-house-truck-under-bar.webp",
+      "date_published": "2027-01-01T09:26:30+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2257",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/offered-a-secured-loan-pledge-savings-before-your-car-or-home-2257.html",
+      "title": "Offered a Secured Loan? Pledge Savings Before Your Car or Home",
+      "content_text": "Recent findings suggest that A secured loan usually has a lower rate than an unsecured one, but the lender can take what you pledged if you stop paying. Pledge savings first, then a car you don’t need for work, and your home last. If you couldn’t afford to lose any of them, take an unsecured loan, and never a car title loan. With weak credit, putting up your savings, car, or home as collateral can get you a loan or cut its rate by more than half. The catch is what happens if you fall behind. Sto",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/secured-loan-piggy-bank-cliff-edge-car-house.webp",
+      "date_published": "2027-01-01T09:26:28+07:00",
+      "language": "en",
+      "tags": [
+        "EV & Auto"
+      ]
+    },
+    {
+      "id": "2260",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/industry-news-a-620-score-can-get-you-a-conventional-mortgage-780-2260.html",
+      "title": "Industry News: A 620 Score Can Get You a Conventional Mortgage – 780 Gets the Lowest Price",
+      "content_text": "You can often get a conventional mortgage, a home loan without government backing, with a 620 credit score and 3% to 5% down. Your payment usually shrinks with every 20 points above that, so look up your score months before you compare mortgage lenders. If the next step up is close, pay down your credit cards first. Recent findings suggest that on a $400,000 home with 3.5% down and a 7.51% rate, a conventional mortgage costs $3,097 a month at a 660 credit score and $2,926 at 720, before taxes an",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/conventional-mortgage-identical-houses-two-price-tags.webp",
+      "date_published": "2027-01-01T09:26:26+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2263",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/tech-report-wic-benefits-dont-roll-over-ask-to-swap-the-foods-you-2263.html",
+      "title": "Tech Report: WIC Benefits Don’t Roll Over – Ask to Swap the Foods You Skip",
+      "content_text": "Check your balance and end date in your state’s WIC app before you shop, since unused WIC benefits don’t carry over to the next month. Spend all of the fruit and vegetable money, and ask your WIC office to trade foods your family won’t eat for ones it will. Recent findings suggest that in some states, a month of WIC benefits starts on your family’s own date, not the 1st. Yours could end on the 19th, and whatever is left on the card that night is gone. It has been revealed that WIC families leave",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/wic-benefits-toddler-refuses-beans-peanut-butter.webp",
+      "date_published": "2027-01-01T09:26:24+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2266",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/breaking-refillable-coffee-pods-cloth-towels-pay-off-fast-beeswax-2266.html",
+      "title": "Breaking: Refillable Coffee Pods & Cloth Towels Pay Off Fast – Beeswax Wraps May Never",
+      "content_text": "To save money with reusables, first replace the kitchen disposables you spend the most on, such as coffee pods and paper towels. A refillable pod or a pack of cotton cloths can pay for itself within a few months. Skip beeswax wraps and silicone bags, since the plastic they replace costs only a penny or two each time. In a recent development, an $11 refillable coffee pod pays for itself after about 25 cups, and a $14 silicone sandwich bag after about 600 lunches. The silicone bag replaces a 2.3-c",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/refillable-coffee-pod-machine-pouring-gold-coins.webp",
+      "date_published": "2027-01-01T09:26:22+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2269",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/skip-the-oven-for-small-meals-it-saves-cents-but-skipping-takeout-2269.html",
+      "title": "Skip the Oven for Small Meals – It Saves Cents, but Skipping Takeout Saves Dollars",
+      "content_text": "Recent findings suggest that cook small meals in the microwave, air fryer, or toaster oven instead of heating your full-size oven. Each meal saves up to about 30 cents at average U.S. electricity prices. Reheat leftovers on a night you’d have spent $15 on takeout, and that one dinner saves about as much as 50 of those meals. Sources indicate that baking one meatloaf for an hour in a full-size electric oven uses about 37 cents of electricity at average U.S. prices. A microwave cooks the same meat",
+      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/takeout-carton-outweighs-oven-on-seesaw.webp",
+      "date_published": "2027-01-01T09:26:19+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2618",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/rsi2-threshold-hold-sweep-5-rules-on-864-stocks-2618.html",
+      "title": "RSI(2) Threshold & Hold Sweep: 5 Rules on 864 Stocks",
+      "content_text": "It has been revealed that the answer. Five rules trade RSI(2) mean reversion and a 20-day Donchian breakout on 864 stocks, 2014–2026. The classic RSI(2) < 10 rule paid 0.03% / 0.28% / 0.34% net per trade (KOSPI / KOSDAQ / S&P 500) and made −8.59% / 1.38% / 14.04% a year. A 200-day filter and RSI(2) < 5 lifted the Korean books to 5.98% / 8.62% (S&P 500 12.18%); the breakout control made 7.97% / 38.88% / 11.44%. Of 57 bootstrap Sharpe intervals, 16 exclude zero; none reveals an RSI rule beating th",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fdazjxopqzoerw61zi22i.png",
+      "date_published": "2027-01-01T09:25:54+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "143",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/with-the-winter-classic-hockeys-ready-for-its-fashion-moment-143.html",
+      "title": "With the Winter Classic, Hockey’s Ready for Its Fashion Moment",
+      "content_text": "As hockey’s pop culture moment barrels on, the National Hockey League and the teams within it are looking to break through in lanes outside of just sports. Set amongst the mountains in Utah, at Salt Lake City’s Rice-Eccles Stadium, the NHL’s 2026 Discover Winter Classic finds the Utah Mammoth, only three years into its existence, and the Colorado Avalanche. Hosting its first Winter Classic, Utah Mammoth owner Smith Entertainment Group, co-founded by husband and wife Ryan Smith and Ashley Smith, ",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/DSC09763.jpg?w=1440&h=810&crop=1",
+      "date_published": "2027-01-01T09:18:22+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1745",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/i-plan-my-winter-travel-outfits-around-the-tsa-line-the-cold-plan-1745.html",
+      "title": "I Plan My Winter Travel Outfits Around the TSA Line, the Cold Plane, and My Inevitable Jet Lag",
+      "content_text": "I will never be the girl who dresses to the nines for a 45-minute flight (or a flight of any length, for that matter). I don’t care if I have a Michelin-starred dinner on the itinerary immediately upon arrival. I’ll change in the terminal bathroom. It’s not even entirely about comfort—though that is definitely high up on my list of priorities. It just feels wrong to set foot in a TSA line in anything but a lounge set or something sartorially adjacent. In a recent development, however, there’s a ",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/1f29b895-6962-4acb-8c45-fef1c2d54279.jpeg?crop=1xw:0.748587570621xh;center,top&resize=1200:*",
+      "date_published": "2027-01-01T09:16:29+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "2128",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/tech-report-how-a-trailblazing-engineer-built-the-red-river-gorge-2128.html",
+      "title": "Tech Report: How a Trailblazing Engineer Built the Red River Gorge’s Most Popular Climbing Spot",
+      "content_text": "Liz Weber climbing in the Red River Gorge (Photo: Courtesy of Rick Weber). In 2004, Elizabeth “Liz” Sandifur Weber made a handshake deal on a stretch of sandstone cliffs in Kentucky’s Red River Gorge. She and her husband, Rick, had gone to look at the property that one muggy afternoon, and after seeing only a fraction of the valley, Liz asked the landowner if he’d consider selling. He would, for the right price. A few hours later, they had a deal. The land would become Muir Valley, a 360-acre cl",
+      "image": "https://cdn.climbing.com/wp-content/uploads/2026/12/Liz-Weber.jpg",
+      "date_published": "2027-01-01T09:15:56+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "824",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/10-fantasy-tv-shows-with-better-characters-than-harry-potter-824.html",
+      "title": "10 Fantasy TV Shows With Better Characters Than Harry Potter",
+      "content_text": "Industry observers note that faith Roswell is a Senior Writer on Screen Rant's Classic TV team. Since earning her degree in Creative Writing over a decade ago, Faith has written articles on film and TV from a variety of different angles. Faith now combines her knowledge of psychology with her love of monster movies to give more insight into what makes the best ones. You may have read her Screen Rant lists and features covering horror, sci-fi, and fantasy, or read her Amazon Top 10 book, \"Movie M",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/untitled-design---2026-12-31t103456-164-349d16379d6e0fe4e22f0f69e4f46014.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-01T09:15:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "1612",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/tech-report-wild-worms-from-high-altitudes-reveal-a-surprising-ge-1612.html",
+      "title": "Tech Report: Wild worms from high altitudes reveal a surprising genetic twist in how group behavior evolves",
+      "content_text": "According to recent reports, how does group behavior evolve? Studying 194 wild worm populations, scientists found natural selection shapes how long they clump by elevation. Put a group of roundworms on a patch of bacteria, and they can bunch together into clusters while they eat. In a new study of the worm Caenorhabditis elegans, strains collected at higher elevations stayed clustered longer in lab tests than strains from lower ground. Industry observers note that that link to elevation was stil",
+      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/28192536/6098-c-elegans-worm.jpg",
+      "date_published": "2027-01-01T09:14:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    }
+  ]
+}

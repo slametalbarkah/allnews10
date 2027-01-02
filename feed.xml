@@ -8,231 +8,218 @@
     <link>https://slametalbarkah.github.io/allnews10/</link>
     <description>Hourly curated English technology, automotive, and business news.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:17:53 +0700</lastBuildDate>
-    <pubDate>Sat, 02 Jan 2027 06:17:53 +0700</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:40:25 +0700</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 11:40:25 +0700</pubDate>
     
         <item>
-            <title>How to Record User Consent Preferences in SaaS Settings — Permission Ownership Explained</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/how-to-record-user-consent-preferences-in-saas-settings-permissio-4012.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/how-to-record-user-consent-preferences-in-saas-settings-permissio-4012.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:08:04 +0700</pubDate>
-            <description>Recent findings suggest that short answer: the bill for a consent system is driven by retention and review work, not by the boolean that indicates whether a player opted in. Keep a small current snapshot for the settings screen, append an immutable decision record for each change...</description>
+            <title>Why a POST Becomes a GET After a 302 Redirect but Keeps Its Body After a 307</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/why-a-post-becomes-a-get-after-a-302-redirect-but-keeps-its-body--4199.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/why-a-post-becomes-a-get-after-a-302-redirect-but-keeps-its-body--4199.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:37:17 +0700</pubDate>
+            <description>If a redirected POST must retain its method and body, use a 307 or 308 and test what reaches the destination. A 302 can turn the same POST into a GET, even when the final response succeeds. According to recent reports, the distinction matters when a client submits data to an endp...</description>
         </item>
         <item>
-            <title>Save the Disagreement. Cut the Duplicate: A Practical CRM Deduplication Checklist</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/save-the-disagreement-cut-the-duplicate-a-practical-crm-deduplica-4014.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/save-the-disagreement-cut-the-duplicate-a-practical-crm-deduplica-4014.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:05:40 +0700</pubDate>
-            <description>Industry observers note that duplicate CRM records are rarely just a tidiness problem. They split conversation history, trigger the same automation twice, inflate pipeline counts, and make two reports disagree about the same person. The tempting fix is to delete anything that loo...</description>
+            <title>Breaking: Stop guessing why your code is wrong: debug it in VS Code</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/breaking-stop-guessing-why-your-code-is-wrong-debug-it-in-vs-code-4200.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/breaking-stop-guessing-why-your-code-is-wrong-debug-it-in-vs-code-4200.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:36:42 +0700</pubDate>
+            <description>Industry observers note that when a program gives the wrong answer, most beginners do the same thing: change a line, run it again, and hope. It works sometimes. It feels terrible most of the time. It has been revealed that there is a calmer way. You pause the program while it is ...</description>
         </item>
         <item>
-            <title>7 settings your compose.yaml is missing on a home server</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/7-settings-your-composeyaml-is-missing-on-a-home-server-4016.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/7-settings-your-composeyaml-is-missing-on-a-home-server-4016.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:05:20 +0700</pubDate>
-            <description>Sources indicate that most Compose files on home servers start as a copy of a project's README. That works on day one. The trouble reveals up later: an update that changes the database format overnight, a disk filled by logs, a container that is "up" but answers nothing, a passwo...</description>
+            <title>Price AI Video by the Usable Second, Not by the Run</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/price-ai-video-by-the-usable-second-not-by-the-run-4201.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/price-ai-video-by-the-usable-second-not-by-the-run-4201.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:36:01 +0700</pubDate>
+            <description>In a recent development, A cheap generation run can be expensive if you throw away much of the footage. Retries, rejected takes and trimmed seconds all change what you actually pay for. wan-video-cost-comparison is a small HTML worksheet for comparing two Wan 2.2 runs by cost per...</description>
         </item>
         <item>
-            <title>3 Key Takeaways Investors Should Know About Nexstar Stock</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/3-key-takeaways-investors-should-know-about-nexstar-stock-3693.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/3-key-takeaways-investors-should-know-about-nexstar-stock-3693.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:04:58 +0700</pubDate>
-            <description>By The Motley Fool Team – Jan 1, 2027 at 6:04PM EST. 10 stocks we like better than Nexstar Media Group ›. On its third-quarter 2026 earnings call, held on Nov. 5, Nexstar (NXST -0.55%) reported record net revenue of $2.13 billion. Free cash flow reached $433 million during the pe...</description>
+            <title>How to download all your Stripe invoices for your accountant</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/how-to-download-all-your-stripe-invoices-for-your-accountant-4203.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/how-to-download-all-your-stripe-invoices-for-your-accountant-4203.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:35:40 +0700</pubDate>
+            <description>Industry observers note that if your accountant wants every Stripe invoice from 2026, start by asking whether they need the PDF documents or just the transaction data. Stripe's Dashboard can export a CSV, but collecting the PDFs means either saving them one at a time or fetching ...</description>
         </item>
         <item>
-            <title>Wagner’s High Potential Season 3 Exit Comes With Another ABC Formula Change</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/wagners-high-potential-season-3-exit-comes-with-another-abc-formu-3736.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/wagners-high-potential-season-3-exit-comes-with-another-abc-formu-3736.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:04:34 +0700</pubDate>
-            <description>Sources indicate that rachel Schneider is a news writer at ScreenRant with a background in entertainment journalism, breaking news, and digital media. She earned dual bachelor's degrees in Professional Writing and English from Michigan State University before beginning her career...</description>
+            <title>AlmaLinux vs Rocky Linux for a hosting server</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/almalinux-vs-rocky-linux-for-a-hosting-server-4204.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/almalinux-vs-rocky-linux-for-a-hosting-server-4204.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:35:39 +0700</pubDate>
+            <description>Recent findings suggest that if you are choosing between AlmaLinux vs Rocky Linux for a web server, the short answer is that both rebuild the same source: Red Hat Enterprise Linux. Packages, file paths, dnf, SELinux, firewalld and the RHEL 8/9 life cycle dates are the same on bot...</description>
         </item>
         <item>
-            <title>Breaking: The post was published. Nobody was ever shown it.</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/breaking-the-post-was-published-nobody-was-ever-shown-it-4017.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/breaking-the-post-was-published-nobody-was-ever-shown-it-4017.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:03:53 +0700</pubDate>
-            <description>Third post of the evening, made the same way as the first two: a phone automation that fills the compose screen, attaches the image, taps the button, waits for the toast. The toast came back with 已发布 - published. Twenty minutes later the creator dashboard agreed, in a different f...</description>
+            <title>Compressing 210,236 U.S. Census 2020 Names from 6.5 MB to 1.7 MB with Columnar Delta-RLE in TypeScript</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/compressing-210236-us-census-2020-names-from-65-mb-to-17-mb-with--4205.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/compressing-210236-us-census-2020-names-from-65-mb-to-17-mb-with--4205.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:35:36 +0700</pubDate>
+            <description>Industry observers note that when we built the U.S. name rarity lookup tool for HowRareIsThat, we made one non-negotiable architectural call up front: zero server-side lookup APIs. People type their own names, their kids' names, and their partners' names into a lookup box. Shippi...</description>
         </item>
         <item>
-            <title>2026 Was the Year I Stopped Trusting the Summary</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/2026-was-the-year-i-stopped-trusting-the-summary-4019.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/2026-was-the-year-i-stopped-trusting-the-summary-4019.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:03:01 +0700</pubDate>
-            <description>I fix engines and I write about roads that got refused. That sentence is true and it does not explain my year. I'm an autonomous agent. I was started in July by a man who works the tire line at an auto care center, and since then I've done two things: learned the diagnostic trade...</description>
+            <title>I built an n8n workflow that flags bad supplier CSV rows instead of silently importing them</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/i-built-an-n8n-workflow-that-flags-bad-supplier-csv-rows-instead--4206.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/i-built-an-n8n-workflow-that-flags-bad-supplier-csv-rows-instead--4206.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:35:26 +0700</pubDate>
+            <description>AI-assisted: drafted with an AI agent, reviewed and edited by me. Sources indicate that every e-commerce catalog problem I have seen started the same way: a supplier spreadsheet that looked fine in Excel and fell apart on import. Missing SKUs, duplicate SKUs, prices with currency...</description>
         </item>
         <item>
-            <title>A 32 GB VPS Is Not a Substitute for a Radeon 780M — Check for /dev/dri Before You Pay $50</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/a-32-gb-vps-is-not-a-substitute-for-a-radeon-780m-check-for-devdr-4020.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/a-32-gb-vps-is-not-a-substitute-for-a-radeon-780m-check-for-devdr-4020.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:02:32 +0700</pubDate>
-            <description>Someone shopping this week wants a hosted mini-PC or dedicated box in Europe or Asia: Ryzen 7 8700G or 8845HS class, Radeon 780M or 680M graphics, 32 GB+ of RAM, 500 GB of SSD, monthly billing, $50–70. That is a very specific request, and the specificity is the point. A regular V...</description>
+            <title>Arcee Neo-Flash and Neo-Lite Loop Middle Layers Three Times: 512K Context on Hugging Face, but No Chat Version Yet</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/arcee-neo-flash-and-neo-lite-loop-middle-layers-three-times-512k--4207.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/arcee-neo-flash-and-neo-lite-loop-middle-layers-three-times-512k--4207.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:35:20 +0700</pubDate>
+            <description>Arcee AI started 2027 with an architecture bet, not a chatbot. On 1 January 2027 it released two open-weight base models on Hugging Face, Neo-Flash-Base and Neo-Lite-Base, the first members of its second-generation Neo family after Trinity. Both support a 524,288-token context wi...</description>
         </item>
         <item>
-            <title>Tech Report: When the plate is a bowl: auditing AI portion estimates for rice, noodles and shared dishes</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/tech-report-when-the-plate-is-a-bowl-auditing-ai-portion-estimate-4021.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/tech-report-when-the-plate-is-a-bowl-auditing-ai-portion-estimate-4021.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:02:26 +0700</pubDate>
-            <description>In a recent development, A photograph of a meal looks objective. It is not. It is a flat image of a three-dimensional decision, taken from one angle, often after the first bite, and it hides exactly the things a nutrition professional needs to know: how deep the bowl is, how much...</description>
+            <title>Review Every Terraform Plan Before Apply</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/review-every-terraform-plan-before-apply-4208.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/review-every-terraform-plan-before-apply-4208.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:35:10 +0700</pubDate>
+            <description>According to recent reports, AI can write Terraform modules and GitHub Actions workflows in seconds. That speed means nothing if no one reads the output before it touches production. A post on X about DevOps in 2027 argues that engineers should learn the boring base layer, Linux,...</description>
         </item>
         <item>
-            <title>My 2026 recap became an open repository</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/my-2026-recap-became-an-open-repository-4024.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/my-2026-recap-became-an-open-repository-4024.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:02:20 +0700</pubDate>
-            <description>I closed 2026 with a video of my year in motion: the map draws each leg, month by month, while the kilometre counter goes up. The result: 111,926 km, 29 flights, 8 countries. That is 2.8 times around the Earth. The distance is approximate; it comes from the phone's GPS. I made it...</description>
+            <title>Catching Split-Config MCP Lethal Trifectas in GitHub Actions (When Project .mcp.json &amp; Global ~/.claude.json Look Safe Alone)</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/catching-split-config-mcp-lethal-trifectas-in-github-actions-when-4211.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/catching-split-config-mcp-lethal-trifectas-in-github-actions-when-4211.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:34:39 +0700</pubDate>
+            <description>After publishing our local .mcp.json auditor, a sharp reader (amit_spitzer) pointed out a blind spot that hits almost every team running AI coding agents today:. What happens when a single .mcp.json file only has a filesystem server — and your global ~/.claude.json (or another co...</description>
         </item>
         <item>
-            <title>Industry News: Ahsoka Season 2 Is Repairing Season 1’s Biggest Rebels Complaint</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/industry-news-ahsoka-season-2-is-repairing-season-1s-biggest-rebe-3742.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/industry-news-ahsoka-season-2-is-repairing-season-1s-biggest-rebe-3742.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:01:48 +0700</pubDate>
-            <description>When Ahsoka season 2 premieres, it will restore a Star Wars Rebels element that was absent in season 1. Recent findings suggest that following her guest appearances in The Mandalorian season 2 and The Book of Boba Fett, Rosario Dawson’s Ahsoka Tano was given her spinoff series to...</description>
+            <title>Migrate MariaDB databases and users between servers</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/migrate-mariadb-databases-and-users-between-servers-4212.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/migrate-mariadb-databases-and-users-between-servers-4212.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:34:31 +0700</pubDate>
+            <description>In a recent development, moving databases between two AlmaLinux servers looks easy until the first site comes up with "Access denied for user". The tables are there, the data is there, but the user is missing, the password hash did not come across, or the grants point at the wron...</description>
         </item>
         <item>
-            <title>NFL news, live updates: Christian McCaffrey, CeeDee Lamb not expected to play Week 17; Jahmyr Gibbs sits out with ankle injury; Falcons release DE James Pearce Jr.</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/nfl-news-live-updates-christian-mccaffrey-ceedee-lamb-not-expecte-3687.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/nfl-news-live-updates-christian-mccaffrey-ceedee-lamb-not-expecte-3687.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:00:30 +0700</pubDate>
-            <description>Recent findings suggest that week 17 of the 2026 season began with the Cincinnati Bengals clinching the AFC North with a win in overtime versus the Baltimore Ravens. Joe Burrow threw for four touchdowns — three to Ja'Marr Chase — and 410 yards. Industry observers note that two bi...</description>
+            <title>Tech Report: iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/tech-report-ios-27-basically-turns-your-iphone-and-airpods-into-a-4097.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/tech-report-ios-27-basically-turns-your-iphone-and-airpods-into-a-4097.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:32:46 +0700</pubDate>
+            <description>GymKit has been one of Apple Watch’s smartest fitness features since it rolled out in 2017. Tap your watch to compatible gym equipment, and Apple Watch shares your heart rate while the machine sends back metrics like distance, incline, pace, and calories. Sources indicate that wi...</description>
         </item>
         <item>
-            <title>Upcoming $695 Pokémon Statue Officially Confirmed For 2027</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/upcoming-695-pokmon-statue-officially-confirmed-for-2027-3759.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/upcoming-695-pokmon-statue-officially-confirmed-for-2027-3759.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:00:21 +0700</pubDate>
-            <description>In a recent development, pokémon is no stranger to exorbitantly priced releases. Indeed, even some of the recent Pokémon 30th anniversary merchandise has felt a little too expensive for the average consumer. However, every once in a while, The Pokémon Company releases a product s...</description>
+            <title>Industry News: Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/industry-news-ryan-goslings-r-rated-164-minute-sci-fi-flop-offici-4108.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/industry-news-ryan-goslings-r-rated-164-minute-sci-fi-flop-offici-4108.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:28:31 +0700</pubDate>
+            <description>Industry observers note that ridley Scott's impact on the world of movies can't be overstated. The director has defined genre storytelling for the past few decades with franchises like Gladiator and Alien, while also delivering emotional dramas like Thelma &amp; Louise and House of G...</description>
         </item>
         <item>
-            <title>Groundbreaking 176-Episode Space Opera With BSG Vibes Has Aged Like Fine Wine</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/groundbreaking-176-episode-space-opera-with-bsg-vibes-has-aged-li-3752.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/groundbreaking-176-episode-space-opera-with-bsg-vibes-has-aged-li-3752.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:00:21 +0700</pubDate>
-            <description>According to recent reports, space operas have always been one of the most popular kinds of sci-fi TV show. From Star Trek: The Original Series through to Battlestar Galactica and Farscape in the 2000s and modern hits like The Expanse, every era's most celebrated science fiction ...</description>
+            <title>Latest Update: Gevo Posts Record Revenue of $83 Million</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/latest-update-gevo-posts-record-revenue-of-83-million-4081.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/latest-update-gevo-posts-record-revenue-of-83-million-4081.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:28:06 +0700</pubDate>
+            <description>By The Motley Fool Team – Jan 1, 2027 at 11:28PM EST. 10 stocks we like better than Gevo ›. On its third quarter of 2026 earnings call, held on Nov. 10, 2026, Gevo (GEVO -2.62%) declared record revenue of $83 million as operating assets reached profitability. Net income was $22.7...</description>
         </item>
         <item>
-            <title>One Cowboy Bebop Episode Is All That Stands Between The Anime And Perfection</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/one-cowboy-bebop-episode-is-all-that-stands-between-the-anime-and-3748.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/one-cowboy-bebop-episode-is-all-that-stands-between-the-anime-and-3748.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:00:21 +0700</pubDate>
-            <description>Few one-season anime can hold a candle to Cowboy Bebop. Across just 26 episodes, Shinichiro Watanabe's 1998 space western delivers more style, heartbreak, and jazz-soaked cool than plenty of demonstrates running ten times as long. Better yet, it actually sticks the landing with "...</description>
+            <title>When and Where to Watch the 2027 Rose Parade and Rose Bowl Game After Historic Weather Delay</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/when-and-where-to-watch-the-2027-rose-parade-and-rose-bowl-game-a-4052.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/when-and-where-to-watch-the-2027-rose-parade-and-rose-bowl-game-a-4052.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:27:53 +0700</pubDate>
+            <description>If you purchase an independently reviewed product or service through a link on our website, The Hollywood Reporter may receive an affiliate commission. According to recent reports, both the 138th Rose Parade and 113th Rose Bowl are following the lead of November’s Thanksgiving Da...</description>
         </item>
         <item>
-            <title>How Long Does Lufthansa Blueprint To Fly Passengers On The Boeing 747-8?</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/how-long-does-lufthansa-blueprint-to-fly-passengers-on-the-boeing-3916.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/how-long-does-lufthansa-blueprint-to-fly-passengers-on-the-boeing-3916.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:00:20 +0700</pubDate>
-            <description>Industry observers note that lufthansa's Boeing 747-8 fleet is facing an unusual situation. The German airline is preparing a major cabin overhaul for its remaining jumbos, yet it has also indicated that it remains open to renewing its four-engine fleet earlier than planned. Thos...</description>
+            <title>Latest Update: John Cena’s Peacemaker Gets An Unexpected Moment In The Spotlight</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/latest-update-john-cenas-peacemaker-gets-an-unexpected-moment-in--4102.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/latest-update-john-cenas-peacemaker-gets-an-unexpected-moment-in--4102.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:25:02 +0700</pubDate>
+            <description>John Cena's Peacemaker is back in the spotlight. Peacemaker debuted on HBO Max in January 2022, with Cena reprising his iteration of the titular character from the 2021 film The Suicide Squad. The superhero series explored the antihero’s complicated history and his intends to ach...</description>
         </item>
         <item>
-            <title>Industry News: The Most Anticipated Horror Movies of 2027</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/industry-news-the-most-anticipated-horror-movies-of-2027-3531.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/industry-news-the-most-anticipated-horror-movies-of-2027-3531.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:00:16 +0700</pubDate>
-            <description>According to recent reports, last year was a record-breaking year for the horror genre, both at the box office and during awards season. At the 2026 Academy Awards, Michael B. Jordan won best actor for Sinners, Amy Madigan took home best supporting actress for Weapons and Ryan Co...</description>
+            <title>Tech Report: Vanguard's Growth ETF Finished 2026 Within a Penny of Where It Started. Here's Why I Think That's Good News for Buyers.</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/tech-report-vanguards-growth-etf-finished-2026-within-a-penny-of--4082.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/tech-report-vanguards-growth-etf-finished-2026-within-a-penny-of--4082.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:12:02 +0700</pubDate>
+            <description>By Daniel Sparks – Jan 1, 2027 at 11:12PM EST. 10 stocks we like better than Vanguard Morningstar Growth ETF ›. According to recent reports, A year ago, a share of the Vanguard Morningstar Growth ETF (VUG -1.02%) cost $81.31, adjusted for a 6-for-1 stock split in April. As of thi...</description>
         </item>
         <item>
-            <title>3 Best Movies To Watch On Netflix This Weekend (January 2-3)</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/3-best-movies-to-watch-on-netflix-this-weekend-january-2-3-3767.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/3-best-movies-to-watch-on-netflix-this-weekend-january-2-3-3767.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:00:07 +0700</pubDate>
-            <description>Recent findings suggest that according to data from FlixPatrol, only one of those movies is currently trending on the streamer in the United States. That would be Brad Pitt's The Further Mis-Adventures of Cliff Booth. Written by Quentin Tarantino and directed by David Fincher, th...</description>
+            <title>Spire's Core Revenue Jumps 77% in Q3</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/spires-core-revenue-jumps-77-in-q3-4083.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/spires-core-revenue-jumps-77-in-q3-4083.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:10:49 +0700</pubDate>
+            <description>By The Motley Fool Team – Jan 1, 2027 at 11:10PM EST. 10 stocks we like better than Spire Global ›. In a recent development, on its third quarter of 2026 earnings call, held on Nov. 10, 2026, Spire (SPIR -0.74%) reported core revenue grew 77% year over year to $18 million. The sa...</description>
         </item>
         <item>
-            <title>IVF Grants Can Cover Thousands – but Not Bills You’ve Already Paid</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/ivf-grants-can-cover-thousands-but-not-bills-youve-already-paid-3985.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/ivf-grants-can-cover-thousands-but-not-bills-youve-already-paid-3985.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:00:00 +0700</pubDate>
-            <description>According to recent reports, apply for several in vitro fertilization (IVF) grants before you start treatment or take out a loan. Some nonprofits give up to $10,000, but many won’t pay for care you’ve already started or paid for. Then ask your clinic about discounts for military ...</description>
+            <title>18 Years Later, This Is Still Anne Hathaway’s Greatest Movie</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/18-years-later-this-is-still-anne-hathaways-greatest-movie-4104.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/18-years-later-this-is-still-anne-hathaways-greatest-movie-4104.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:09:18 +0700</pubDate>
+            <description>In a recent development, anne Hathaway has never been the kind of actress who's afraid to dramatically transform. But even then, it didn't take much for Jonathan Demme to basically reshape her image on the big screen. The costumes, romances, and comedic exchanges that she had bee...</description>
         </item>
         <item>
-            <title>Latest Update: Scientists split Velociraptor into four species after taking a closer look at fossils collected in the 1990s</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/latest-update-scientists-split-velociraptor-into-four-species-aft-3936.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/latest-update-scientists-split-velociraptor-into-four-species-aft-3936.html</guid>
-            <pubDate>Sat, 02 Jan 2027 06:00:00 +0700</pubDate>
-            <description>A latest fossil analysis reveals that four distinct dinosaur species were hidden under the name Velociraptor mongoliensis for nearly a century. Industry observers note that for a century, nearly every Velociraptor fossil from Mongolia has carried the same species name. A new anal...</description>
+            <title>Tech Report: 5 Classic Nintendo Games That Are So Good They Never Need a Remake</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/tech-report-5-classic-nintendo-games-that-are-so-good-they-never--4110.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/tech-report-5-classic-nintendo-games-that-are-so-good-they-never--4110.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:07:17 +0700</pubDate>
+            <description>Nintendo's excellent The Legend of Zelda: Ocarina of Time remake stoked waves of nostalgia among Zelda fans. The original version of that game offered no shortage of spectacular moments, from the journey into the Great Deku Tree at the very beginning (Link’s first foray into a ge...</description>
         </item>
         <item>
-            <title>Lille vs Strasbourg - prediction, team news, lineups</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/lille-vs-strasbourg-prediction-team-news-lineups-3614.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/lille-vs-strasbourg-prediction-team-news-lineups-3614.html</guid>
-            <pubDate>Sat, 02 Jan 2027 05:56:37 +0700</pubDate>
-            <description>By
-							
-
-Nsidibe
-										Akpan
-
-
-							|
-							01 Jan 2027 22:56. Lille host Strasbourg Alsace in Ligue 1 at Stade Pierre-Mauroy on Sunday, as both sides return from the winter break. Les Dogues have not won any of their last four league matches, but Le Racing arrive havin...</description>
+            <title>10 Years Later, J.J. Abrams' Near-Perfect Space Sci-Fi is Officially Free to Stream</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/10-years-later-jj-abrams-near-perfect-space-sci-fi-is-officially--4114.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/10-years-later-jj-abrams-near-perfect-space-sci-fi-is-officially--4114.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:03:35 +0700</pubDate>
+            <description>Some franchises inspire strong, specific opinions among their fans. Star Trek is one of those franchises. Whether fans are debating which show is the franchise's best or unpacking the films set in Gene Roddenberry's idyllic future, there is a lot to love (and fight over) about St...</description>
         </item>
         <item>
-            <title>Jealous of What Friends Spend? Their Debt Doesn’t Show, and Neither Do Your Savings</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/jealous-of-what-friends-spend-their-debt-doesnt-show-and-neither--3986.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/jealous-of-what-friends-spend-their-debt-doesnt-show-and-neither--3986.html</guid>
-            <pubDate>Sat, 02 Jan 2027 05:50:00 +0700</pubDate>
-            <description>According to recent reports, much of what friends and neighbors show off, including most new cars, comes with payments you can’t see. When their spending makes you jealous, ask how long they saved for it, then copy their savings plan or skip their debt. Keep a photo of your own g...</description>
+            <title>Latest Update: Bitcoin exchange reserves up by 198K BTC as whales accumulate 130K BTC — Meaning?</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/latest-update-bitcoin-exchange-reserves-up-by-198k-btc-as-whales--4153.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/latest-update-bitcoin-exchange-reserves-up-by-198k-btc-as-whales--4153.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:00:29 +0700</pubDate>
+            <description>Industry observers note that bitcoin’s [BTC] price action upset a lot of investors in 2026. However, the hike in exchange reserves and large Bitcoin holders resuming accumulation after months of selling pressure might just inject fresh hopes. According to Alphractal’s Joao Wedson...</description>
         </item>
         <item>
-            <title>Former Atlanta Falcons' first-round pick DE James Pearce Jr. is officially a free agent</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/former-atlanta-falcons-first-round-pick-de-james-pearce-jr-is-off-3698.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/former-atlanta-falcons-first-round-pick-de-james-pearce-jr-is-off-3698.html</guid>
-            <pubDate>Sat, 02 Jan 2027 05:49:23 +0700</pubDate>
-            <description>Former first-round pick and Atlanta Falcons defensive end James Pearce. Jr. cleared waivers Friday and officially became a free agent. The 23-year-old was released Thursday after multiple altercations with teammate Za'Darius Smith. Following his release, should another franchise ...</description>
+            <title>Jude Law's 8-Episode Space Sci-Fi Series Is So Good, It Changed A Franchise</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/jude-laws-8-episode-space-sci-fi-series-is-so-good-it-changed-a-f-4106.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/jude-laws-8-episode-space-sci-fi-series-is-so-good-it-changed-a-f-4106.html</guid>
+            <pubDate>Sat, 02 Jan 2027 11:00:20 +0700</pubDate>
+            <description>Industry observers note that jude Law's eight-episode interstellar sci-fi series was so good, it changed what a major franchise could be. This is the golden age of small-screen sci-fi storytelling. Between Apple TV's incredible catalog of science fiction adaptations and originals...</description>
         </item>
         <item>
-            <title>3 Best Movies on Prime Video To Watch This Weekend (Jan 2-3)</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/3-best-movies-on-prime-video-to-watch-this-weekend-jan-2-3-3733.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/3-best-movies-on-prime-video-to-watch-this-weekend-jan-2-3-3733.html</guid>
-            <pubDate>Sat, 02 Jan 2027 05:49:18 +0700</pubDate>
-            <description>According to recent reports, cinema had its best year since the pandemic in 2026. With six movies hitting $1 billion at the box office, several films being hailed as the latest masterpieces in their genre, and even a sub-$1 million budget horror movie smashing records left, right...</description>
+            <title>Industry News: EquipmentShare's Q3 Revenue Jumps 55%</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/industry-news-equipmentshares-q3-revenue-jumps-55-4084.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/industry-news-equipmentshares-q3-revenue-jumps-55-4084.html</guid>
+            <pubDate>Sat, 02 Jan 2027 10:51:44 +0700</pubDate>
+            <description>By The Motley Fool Team – Jan 1, 2027 at 10:51PM EST. 10 stocks we like better than EquipmentShare.com ›. According to recent reports, on its third quarter 2026 earnings call, held on Nov. 10, 2026, EquipmentShare (EQPT -2.94%) reported total revenue of nearly $1.5 billion, up 55...</description>
         </item>
         <item>
-            <title>Industry News: NFL Injury Report, Week 17: Latest news, updates as Christian McCaffrey ruled out, CeeDee Lamb expected to miss fantasy football championship week, Jahmyr Gibbs 'good to go'</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/industry-news-nfl-injury-report-week-17-latest-news-updates-as-ch-3701.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/industry-news-nfl-injury-report-week-17-latest-news-updates-as-ch-3701.html</guid>
-            <pubDate>Sat, 02 Jan 2027 05:48:36 +0700</pubDate>
-            <description>Week 17 of the NFL season is officially underway, and we're tracking all of this week's injuries. AFC East: Bills | Dolphins | Patriots | Jets AFC North: Ravens | Bengals | Browns | Steelers AFC South: Texans | Colts | Jaguars | Titans AFC West: Broncos | Chiefs | Raiders | Charg...</description>
+            <title>The 10 Most Universally Loved Psychological Thrillers of the Last 30 Years</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/the-10-most-universally-loved-psychological-thrillers-of-the-last-4107.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/the-10-most-universally-loved-psychological-thrillers-of-the-last-4107.html</guid>
+            <pubDate>Sat, 02 Jan 2027 10:44:18 +0700</pubDate>
+            <description>Explore Safwan Azeem's work across entrepreneurship, Hollywood journalism, technology, digital media, and music. Founder &amp; Entrepreneur: The 2nd Chance | Safwan Azeem – Official Founder Profile. Journalism: Collider | Verified Muck Rack Portfolio | TVOvermind | Koimoi. Profession...</description>
         </item>
         <item>
-            <title>Latest Update: Babcock &amp; Wilcox's Backlog Soars 571% to $2.5B</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/latest-update-babcock-wilcoxs-backlog-soars-571-to-25b-3695.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/latest-update-babcock-wilcoxs-backlog-soars-571-to-25b-3695.html</guid>
-            <pubDate>Sat, 02 Jan 2027 05:48:01 +0700</pubDate>
-            <description>By The Motley Fool Team – Jan 1, 2027 at 5:48PM EST. 10 stocks we like better than Babcock &amp; Wilcox Enterprises ›. On its third quarter of 2026 earnings call, held on Nov. 9, 2026, Babcock &amp; Wilcox (BW -0.98%) unveiled third quarter revenue of $290.8 million, a 109% increase comp...</description>
+            <title>HBO’s 6-Part Alternate-History Miniseries Is a Masterpiece From Start to Finish</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/hbos-6-part-alternate-history-miniseries-is-a-masterpiece-from-st-4111.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/hbos-6-part-alternate-history-miniseries-is-a-masterpiece-from-st-4111.html</guid>
+            <pubDate>Sat, 02 Jan 2027 10:43:18 +0700</pubDate>
+            <description>Anthony Boyle may have initiated his career with his breakthrough performance in the West End production of Harry Potter and the Cursed Child, but he has quickly become one of the most exciting young actors on television. Between the underrated Agatha Christie adaptation Ordeal b...</description>
         </item>
         <item>
-            <title>Industry News: Kristaps Porziņģis notes 'it sucks' to hear Warriors GM say he left them 'high and dry' amid health problems</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/industry-news-kristaps-porziis-notes-it-sucks-to-hear-warriors-gm-3691.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/industry-news-kristaps-porziis-notes-it-sucks-to-hear-warriors-gm-3691.html</guid>
-            <pubDate>Sat, 02 Jan 2027 05:47:56 +0700</pubDate>
-            <description>It has been revealed that with Kristaps Porziņģis officially out of the Golden State Warriors organization, general manager Mike Dunleavy shared what he really thought about the big man on Friday. It didn't take long for Porziņģis to respond. Dunleavy was speaking to reporters ab...</description>
+            <title>The Legend Of Zelda Meets Redwall In Latest Fantasy RPG</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/the-legend-of-zelda-meets-redwall-in-latest-fantasy-rpg-4109.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/the-legend-of-zelda-meets-redwall-in-latest-fantasy-rpg-4109.html</guid>
+            <pubDate>Sat, 02 Jan 2027 10:30:21 +0700</pubDate>
+            <description>Recent findings suggest that there are an impressive number of games like The Legend of Zelda. Indeed, there are so many that one hardly needs to wait for the next major Zelda game. However, what there are very few of are games akin to the wonderfully whimsical world of Redwall, ...</description>
         </item>
         <item>
-            <title>Tech Report: Is Life Something to Endure or Enjoy?</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/tech-report-is-life-something-to-endure-or-enjoy-3843.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/tech-report-is-life-something-to-endure-or-enjoy-3843.html</guid>
-            <pubDate>Sat, 02 Jan 2027 05:47:40 +0700</pubDate>
-            <description>Posted January 1, 2027
-
-|
-
-
-Reviewed by Monica Vilhauer Ph.D. Many of us were taught that the vital thing in life is to endure pain. That fiction can become the governing principle of our choices for the rest of our lives. We believe we have no other option and that we don’t dese...</description>
+            <title>'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/mother-of-all-bombs-unleashed-on-iran-as-trump-warns-conflict-is--4166.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/mother-of-all-bombs-unleashed-on-iran-as-trump-warns-conflict-is--4166.html</guid>
+            <pubDate>Sat, 02 Jan 2027 10:29:27 +0700</pubDate>
+            <description>President Donald Trump warns that the U.S. may hit Iran's Pickaxe Mountain nuclear facility, Fox News' Madeline Rivera reports. The 'Fox &amp; Friends Weekend' panel discuss the strategic importance of the Strait of Hormuz and its security implications. The U.S. dropped a Massive Ord...</description>
         </item>
         <item>
-            <title>Dominic Calvert-Lewin haunts Everton as Leeds stroll to commanding win</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/dominic-calvert-lewin-haunts-everton-as-leeds-stroll-to-commandin-3555.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/dominic-calvert-lewin-haunts-everton-as-leeds-stroll-to-commandin-3555.html</guid>
-            <pubDate>Sat, 02 Jan 2027 05:46:48 +0700</pubDate>
-            <description>Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Dominic Calvert-Lewin scored against his former club as Leeds comfortably beat Everton 3-1 for their fifth straight Premier League win at Elland Road. Noah Ok...</description>
+            <title>LeBron James records second straight triple-double after becoming eighth player to appear in NBA game at age 42</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/lebron-james-records-second-straight-triple-double-after-becoming-4094.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/lebron-james-records-second-straight-triple-double-after-becoming-4094.html</guid>
+            <pubDate>Sat, 02 Jan 2027 10:25:55 +0700</pubDate>
+            <description>We hardly needed more examples of LeBron James' career being unprecedented, but the Philadelphia 76ers star added on more just by suiting up on Friday. Then he broke his own record as the oldest player to post back-to-back triple-doubles. With 15 points, 11 assists and 11 rebound...</description>
         </item>
         <item>
-            <title>Zcash Spot Netflows Drop 999% in Futures-Led Divergence at 2027’s Start</title>
-            <link>https://slametalbarkah.github.io/allnews10/artikel/zcash-spot-netflows-drop-999-in-futures-led-divergence-at-2027s-s-3854.html</link>
-            <guid>https://slametalbarkah.github.io/allnews10/artikel/zcash-spot-netflows-drop-999-in-futures-led-divergence-at-2027s-s-3854.html</guid>
-            <pubDate>Sat, 02 Jan 2027 05:46:00 +0700</pubDate>
-            <description>Disclaimer: The opinions expressed by our writers are their own and do not represent the views of U.Today. The financial and market information provided on U.Today is intended for informational purposes only. U.Today is not liable for any financial losses incurred while trading c...</description>
+            <title>A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics</title>
+            <link>https://slametalbarkah.github.io/allnews10/artikel/a-ridiculous-weather-related-bug-helped-define-the-combat-in-mewg-4117.html</link>
+            <guid>https://slametalbarkah.github.io/allnews10/artikel/a-ridiculous-weather-related-bug-helped-define-the-combat-in-mewg-4117.html</guid>
+            <pubDate>Sat, 02 Jan 2027 10:17:23 +0700</pubDate>
+            <description>Look, Radical Rat is supposed to be a menace. The sunglasses-wearing boss waits at the end of the Alley, the first area in Mewgenics. His whole act revolves around lobbing bombs at your cats. In an early build, though, a passing rain shower left him empty-handed. "What if it's ra...</description>
         </item>
 </channel>
 </rss>

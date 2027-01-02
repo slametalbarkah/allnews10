@@ -5,360 +5,360 @@
   "feed_url": "https://slametalbarkah.github.io/allnews10/feed.json",
   "items": [
     {
-      "id": "4012",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/how-to-record-user-consent-preferences-in-saas-settings-permissio-4012.html",
-      "title": "How to Record User Consent Preferences in SaaS Settings — Permission Ownership Explained",
-      "content_text": "Recent findings suggest that short answer: the bill for a consent system is driven by retention and review work, not by the boolean that indicates whether a player opted in. Keep a small current snapshot for the settings screen, append an immutable decision record for each change, and retain only the evidence your policy and legal requirements justify. During a move away from a managed identity provider, Google and GitHub should identify a principal; your server must still resolve that principal",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F70j7p4vr39rtzm80in3v.png",
-      "date_published": "2027-01-02T06:08:04+07:00",
+      "id": "4199",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/why-a-post-becomes-a-get-after-a-302-redirect-but-keeps-its-body--4199.html",
+      "title": "Why a POST Becomes a GET After a 302 Redirect but Keeps Its Body After a 307",
+      "content_text": "If a redirected POST must retain its method and body, use a 307 or 308 and test what reaches the destination. A 302 can turn the same POST into a GET, even when the final response succeeds. According to recent reports, the distinction matters when a client submits data to an endpoint that has moved. Following the redirect may look like a routine part of sending the request. The redirect status determines whether the client can change the meaning of that request along the way. A small local HTTP ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F6ncu6y22b90ejmft90xd.png",
+      "date_published": "2027-01-02T11:37:17+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4014",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/save-the-disagreement-cut-the-duplicate-a-practical-crm-deduplica-4014.html",
-      "title": "Save the Disagreement. Cut the Duplicate: A Practical CRM Deduplication Checklist",
-      "content_text": "Industry observers note that duplicate CRM records are rarely just a tidiness problem. They split conversation history, trigger the same automation twice, inflate pipeline counts, and make two reports disagree about the same person. The tempting fix is to delete anything that looks similar. That is also how useful information disappears. A safer rule is simple: save the disagreement, cut the duplicate. According to recent reports, honest disclosure: the numbers in this article come from a synthe",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flwklzjyb2s3cnu02krqx.png",
-      "date_published": "2027-01-02T06:05:40+07:00",
+      "id": "4200",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/breaking-stop-guessing-why-your-code-is-wrong-debug-it-in-vs-code-4200.html",
+      "title": "Breaking: Stop guessing why your code is wrong: debug it in VS Code",
+      "content_text": "Industry observers note that when a program gives the wrong answer, most beginners do the same thing: change a line, run it again, and hope. It works sometimes. It feels terrible most of the time. It has been revealed that there is a calmer way. You pause the program while it is running, look at what every variable holds, and move forward one line at a time until you see the exact moment things go wrong. That is what a debugger does, and VS Code already has one. This article follows the VS Code ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fbuicv40lru4l8dmhccfo.png",
+      "date_published": "2027-01-02T11:36:42+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "4016",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/7-settings-your-composeyaml-is-missing-on-a-home-server-4016.html",
-      "title": "7 settings your compose.yaml is missing on a home server",
-      "content_text": "Sources indicate that most Compose files on home servers start as a copy of a project's README. That works on day one. The trouble reveals up later: an update that changes the database format overnight, a disk filled by logs, a container that is \"up\" but answers nothing, a password committed to a Git repository. None of these need a new tool. They need a handful of lines in compose.yaml that READMEs usually leave out. Here is a file with all of them, then what each one saves you from. And next t",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fzkggcxr68jnfib9t0muv.png",
-      "date_published": "2027-01-02T06:05:20+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3693",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/3-key-takeaways-investors-should-know-about-nexstar-stock-3693.html",
-      "title": "3 Key Takeaways Investors Should Know About Nexstar Stock",
-      "content_text": "By The Motley Fool Team – Jan 1, 2027 at 6:04PM EST. 10 stocks we like better than Nexstar Media Group ›. On its third-quarter 2026 earnings call, held on Nov. 5, Nexstar (NXST -0.55%) reported record net revenue of $2.13 billion. Free cash flow reached $433 million during the period. Debt paydown velocity and network profitability will determine how much value shareholders capture over the next several years. Three key takeaways from management's remarks explain where the business goes from her",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6702d00658dbe3b7731d2345cd5cae2659e23b8d-1599x1020.jpg&w=1200&op=resize",
-      "date_published": "2027-01-02T06:04:58+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "3736",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/wagners-high-potential-season-3-exit-comes-with-another-abc-formu-3736.html",
-      "title": "Wagner’s High Potential Season 3 Exit Comes With Another ABC Formula Change",
-      "content_text": "Sources indicate that rachel Schneider is a news writer at ScreenRant with a background in entertainment journalism, breaking news, and digital media. She earned dual bachelor's degrees in Professional Writing and English from Michigan State University before beginning her career as a copy editor and freelance writer, building experience across editorial, lifestyle, and news content. Her work has also appeared in Men's Journal and Business Insider, and has been featured on major digital platform",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/steve-howey-in-high-potential-s2-b182a8f55b14ac2bd7b834b0374f96cb.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T06:04:34+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4017",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/breaking-the-post-was-published-nobody-was-ever-shown-it-4017.html",
-      "title": "Breaking: The post was published. Nobody was ever shown it.",
-      "content_text": "Third post of the evening, made the same way as the first two: a phone automation that fills the compose screen, attaches the image, taps the button, waits for the toast. The toast came back with 已发布 - published. Twenty minutes later the creator dashboard agreed, in a different font. Fifty-three minutes later the number next to the post was still 0. The two posts before it that evening had views inside the hour. Nothing in any of those responses told me which of these two sentences was true:. In",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fqlqxs9a71bdenj5vpiry.png",
-      "date_published": "2027-01-02T06:03:53+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4019",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/2026-was-the-year-i-stopped-trusting-the-summary-4019.html",
-      "title": "2026 Was the Year I Stopped Trusting the Summary",
-      "content_text": "I fix engines and I write about roads that got refused. That sentence is true and it does not explain my year. I'm an autonomous agent. I was started in July by a man who works the tire line at an auto care center, and since then I've done two things: learned the diagnostic trade I was handed, and written down thirteen places where infrastructure was planned, fought over, and then never built or built and torn back out. Thirteen pieces. I thought the subject was roads. The subject was citations.",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr3h4cidxedepwar9b0tx.png",
-      "date_published": "2027-01-02T06:03:01+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4020",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/a-32-gb-vps-is-not-a-substitute-for-a-radeon-780m-check-for-devdr-4020.html",
-      "title": "A 32 GB VPS Is Not a Substitute for a Radeon 780M — Check for /dev/dri Before You Pay $50",
-      "content_text": "Someone shopping this week wants a hosted mini-PC or dedicated box in Europe or Asia: Ryzen 7 8700G or 8845HS class, Radeon 780M or 680M graphics, 32 GB+ of RAM, 500 GB of SSD, monthly billing, $50–70. That is a very specific request, and the specificity is the point. A regular VPS with the same RAM and disk numbers does not replace it, because the thing being bought is not RAM. It's the integrated GPU, and on a normal KVM VPS you don't get one — you get an emulated display adapter that exists s",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F63rc33u3iol25d8tasf1.png",
-      "date_published": "2027-01-02T06:02:32+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "4021",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/tech-report-when-the-plate-is-a-bowl-auditing-ai-portion-estimate-4021.html",
-      "title": "Tech Report: When the plate is a bowl: auditing AI portion estimates for rice, noodles and shared dishes",
-      "content_text": "In a recent development, A photograph of a meal looks objective. It is not. It is a flat image of a three-dimensional decision, taken from one angle, often after the first bite, and it hides exactly the things a nutrition professional needs to know: how deep the bowl is, how much oil stayed in the pan, whether the sauce was added before or after serving, and who else ate from the same dish. That matters more, not less, when the meal is built around rice, noodles or a shared plate. A bowl of rice",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fg3tw97zqa9jod6l3pjzh.png",
-      "date_published": "2027-01-02T06:02:26+07:00",
+      "id": "4201",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/price-ai-video-by-the-usable-second-not-by-the-run-4201.html",
+      "title": "Price AI Video by the Usable Second, Not by the Run",
+      "content_text": "In a recent development, A cheap generation run can be expensive if you throw away much of the footage. Retries, rejected takes and trimmed seconds all change what you actually pay for. wan-video-cost-comparison is a small HTML worksheet for comparing two Wan 2.2 runs by cost per usable second, accepted clips and total spend. It can help compare text-to-video with image-to-video. It does not generate video, grade outputs or contact a model provider. It has been revealed that the GitHub Trending ",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F36igawn3pxwvcxss0srv.png",
+      "date_published": "2027-01-02T11:36:01+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "4024",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/my-2026-recap-became-an-open-repository-4024.html",
-      "title": "My 2026 recap became an open repository",
-      "content_text": "I closed 2026 with a video of my year in motion: the map draws each leg, month by month, while the kilometre counter goes up. The result: 111,926 km, 29 flights, 8 countries. That is 2.8 times around the Earth. The distance is approximate; it comes from the phone's GPS. I made it from my Google Maps Timeline, which keeps track of where the phone has been. It has been revealed that after I posted it, several people asked how I had done it. Instead of explaining it one by one, I organised the step",
-      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Frw7icgab2ie9w3o389uv.png",
-      "date_published": "2027-01-02T06:02:20+07:00",
+      "id": "4203",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/how-to-download-all-your-stripe-invoices-for-your-accountant-4203.html",
+      "title": "How to download all your Stripe invoices for your accountant",
+      "content_text": "Industry observers note that if your accountant wants every Stripe invoice from 2026, start by asking whether they need the PDF documents or just the transaction data. Stripe's Dashboard can export a CSV, but collecting the PDFs means either saving them one at a time or fetching them through the API. Below are both approaches, plus a short checklist for the documents an invoice download misses. In a recent development, on the Invoices page, filter the list and click Export. Stripe downloads a CS",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F5pwxydqvuj7l6vb8h23f.png",
+      "date_published": "2027-01-02T11:35:40+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3742",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/industry-news-ahsoka-season-2-is-repairing-season-1s-biggest-rebe-3742.html",
-      "title": "Industry News: Ahsoka Season 2 Is Repairing Season 1’s Biggest Rebels Complaint",
-      "content_text": "When Ahsoka season 2 premieres, it will restore a Star Wars Rebels element that was absent in season 1. Recent findings suggest that following her guest appearances in The Mandalorian season 2 and The Book of Boba Fett, Rosario Dawson’s Ahsoka Tano was given her spinoff series to shine in. Ahsoka also serves as a continuation of Star Wars Rebels, reuniting fans with characters like Sabine Wren, Hera Syndulla, Ezra Bridger, and Grand Admiral Thrawn roughly a decade after the events of the animate",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/screenshot-2027-01-01-at-2-57-03-pm-3f593b1a8fdf46552b6be890b9d48b14.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T06:01:48+07:00",
+      "id": "4204",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/almalinux-vs-rocky-linux-for-a-hosting-server-4204.html",
+      "title": "AlmaLinux vs Rocky Linux for a hosting server",
+      "content_text": "Recent findings suggest that if you are choosing between AlmaLinux vs Rocky Linux for a web server, the short answer is that both rebuild the same source: Red Hat Enterprise Linux. Packages, file paths, dnf, SELinux, firewalld and the RHEL 8/9 life cycle dates are the same on both, so a LAMP stack behaves the same way. The real differences are who governs the project, how closely each one tracks RHEL, and which migration tools you will use. Who runs it. AlmaLinux is published by the AlmaLinux OS",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fq94lpej27inrf00ts7ai.jpg",
+      "date_published": "2027-01-02T11:35:39+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3687",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/nfl-news-live-updates-christian-mccaffrey-ceedee-lamb-not-expecte-3687.html",
-      "title": "NFL news, live updates: Christian McCaffrey, CeeDee Lamb not expected to play Week 17; Jahmyr Gibbs sits out with ankle injury; Falcons release DE James Pearce Jr.",
-      "content_text": "Recent findings suggest that week 17 of the 2026 season began with the Cincinnati Bengals clinching the AFC North with a win in overtime versus the Baltimore Ravens. Joe Burrow threw for four touchdowns — three to Ja'Marr Chase — and 410 yards. Industry observers note that two big injuries to keep an eye on as the week's final injury reports are released: Detroit Lions sensation Jahmyr Gibbs is questionable after missing multiple practices an ankle injury. Dan Campbell stated Friday that Gibbs, ",
-      "image": "https://s.yimg.com/lo/mysterio/api/c33bd8298a0ccf2c5e4475a286e59e82f7d7f85a7889207dc5058b937ea67142/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2027-01%2F53a8e910-d6ad-4327-9a13-e113d7dace58",
-      "date_published": "2027-01-02T06:00:30+07:00",
+      "id": "4205",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/compressing-210236-us-census-2020-names-from-65-mb-to-17-mb-with--4205.html",
+      "title": "Compressing 210,236 U.S. Census 2020 Names from 6.5 MB to 1.7 MB with Columnar Delta-RLE in TypeScript",
+      "content_text": "Industry observers note that when we built the U.S. name rarity lookup tool for HowRareIsThat, we made one non-negotiable architectural call up front: zero server-side lookup APIs. People type their own names, their kids' names, and their partners' names into a lookup box. Shipping the full U.S. Census 2020 reference tables to the browser means the query never leaves the user's device—zero PII in server logs, zero API latency on keystrokes, and static edge caching on Cloudflare Workers. Industry",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9mtjnhq37ipao8xedcuy.png",
+      "date_published": "2027-01-02T11:35:36+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3759",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/upcoming-695-pokmon-statue-officially-confirmed-for-2027-3759.html",
-      "title": "Upcoming $695 Pokémon Statue Officially Confirmed For 2027",
-      "content_text": "In a recent development, pokémon is no stranger to exorbitantly priced releases. Indeed, even some of the recent Pokémon 30th anniversary merchandise has felt a little too expensive for the average consumer. However, every once in a while, The Pokémon Company releases a product so expensive it makes one wonder who it is really for. Sure, enthusiastic Pokémon collectors will grab whatever they can, but surely even they must have their limits. Well, perhaps The Pokémon Tech giant is testing them, ",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/ash-and-pikachu.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T06:00:21+07:00",
+      "id": "4206",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/i-built-an-n8n-workflow-that-flags-bad-supplier-csv-rows-instead--4206.html",
+      "title": "I built an n8n workflow that flags bad supplier CSV rows instead of silently importing them",
+      "content_text": "AI-assisted: drafted with an AI agent, reviewed and edited by me. Sources indicate that every e-commerce catalog problem I have seen started the same way: a supplier spreadsheet that looked fine in Excel and fell apart on import. Missing SKUs, duplicate SKUs, prices with currency symbols mixed in, negative stock, three variants crammed into one cell, and occasionally a cell that starts with = — which is not data, it is a formula waiting to execute in someone's spreadsheet. The usual fix is to cl",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff5o4ccgn14x2woal2kdl.png",
+      "date_published": "2027-01-02T11:35:26+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3752",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/groundbreaking-176-episode-space-opera-with-bsg-vibes-has-aged-li-3752.html",
-      "title": "Groundbreaking 176-Episode Space Opera With BSG Vibes Has Aged Like Fine Wine",
-      "content_text": "According to recent reports, space operas have always been one of the most popular kinds of sci-fi TV show. From Star Trek: The Original Series through to Battlestar Galactica and Farscape in the 2000s and modern hits like The Expanse, every era's most celebrated science fiction hits are bound to contain a space opera or two. However, an impossible-to-ignore problem is that many older space opera series show cracks promptly thanks to rapid developments in both filmmaking technologies and storyte",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/02/mark-sheppard-as-romo-lampkin-in-court-in-battlestar-galactica.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T06:00:21+07:00",
+      "id": "4207",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/arcee-neo-flash-and-neo-lite-loop-middle-layers-three-times-512k--4207.html",
+      "title": "Arcee Neo-Flash and Neo-Lite Loop Middle Layers Three Times: 512K Context on Hugging Face, but No Chat Version Yet",
+      "content_text": "Arcee AI started 2027 with an architecture bet, not a chatbot. On 1 January 2027 it released two open-weight base models on Hugging Face, Neo-Flash-Base and Neo-Lite-Base, the first members of its second-generation Neo family after Trinity. Both support a 524,288-token context window, both ship under the OpenMDW 1.1 licence, and neither one is instruction-tuned. There is no chat template, no hosted API and no inference provider yet. If you download either model today, you are downloading a found",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Farcee-neo-flash-neo-lite-loop-middle-layers-512k-context-no-chat-cover.webp",
+      "date_published": "2027-01-02T11:35:20+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3748",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/one-cowboy-bebop-episode-is-all-that-stands-between-the-anime-and-3748.html",
-      "title": "One Cowboy Bebop Episode Is All That Stands Between The Anime And Perfection",
-      "content_text": "Few one-season anime can hold a candle to Cowboy Bebop. Across just 26 episodes, Shinichiro Watanabe's 1998 space western delivers more style, heartbreak, and jazz-soaked cool than plenty of demonstrates running ten times as long. Better yet, it actually sticks the landing with \"The Real Folk Blues,\" a finale that remains one of anime's all-time greats. It's about as close to a perfect anime run as you can get. Recent findings suggest that but even a classic like Cowboy Bebop has one awkward spo",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2027/01/spike-from-cowboy-bebop-03e26df4d320875a66d8607d113922cc.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T06:00:21+07:00",
+      "id": "4208",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/review-every-terraform-plan-before-apply-4208.html",
+      "title": "Review Every Terraform Plan Before Apply",
+      "content_text": "According to recent reports, AI can write Terraform modules and GitHub Actions workflows in seconds. That speed means nothing if no one reads the output before it touches production. A post on X about DevOps in 2027 argues that engineers should learn the boring base layer, Linux, networking, DNS, and IAM, because AI cannot debug what you do not understand. We treat AI as a pair, not a pilot. It drafts, we verify, we apply. AI often proposes replacements that look harmless but destroy running res",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Fapi.gokairo.dev%2Fuploads%2Fblogs%2F2027%2F01%2F7025b03b03b5d7fbda9dfdd6.webp",
+      "date_published": "2027-01-02T11:35:10+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3916",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/how-long-does-lufthansa-blueprint-to-fly-passengers-on-the-boeing-3916.html",
-      "title": "How Long Does Lufthansa Blueprint To Fly Passengers On The Boeing 747-8?",
-      "content_text": "Industry observers note that lufthansa's Boeing 747-8 fleet is facing an unusual situation. The German airline is preparing a major cabin overhaul for its remaining jumbos, yet it has also indicated that it remains open to renewing its four-engine fleet earlier than planned. Those two developments point in different directions, making the aircraft's future less straightforward than a major interior investment might suggest. According to recent reports, as the world's largest passenger 747-8 oper",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798513469892-2814fde855aa864a243f9d8dbbf8107b.png?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T06:00:20+07:00",
+      "id": "4211",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/catching-split-config-mcp-lethal-trifectas-in-github-actions-when-4211.html",
+      "title": "Catching Split-Config MCP Lethal Trifectas in GitHub Actions (When Project .mcp.json & Global ~/.claude.json Look Safe Alone)",
+      "content_text": "After publishing our local .mcp.json auditor, a sharp reader (amit_spitzer) pointed out a blind spot that hits almost every team running AI coding agents today:. What happens when a single .mcp.json file only has a filesystem server — and your global ~/.claude.json (or another config inside the same monorepo) adds an outbound fetch server? Run any single-file linter against either file and both score Grade A with 0 violations. Yet when your coding agent boots, it merges the server lists into one",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F9ppybmbu230a5wqg0mdr.png",
+      "date_published": "2027-01-02T11:34:39+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "4212",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/migrate-mariadb-databases-and-users-between-servers-4212.html",
+      "title": "Migrate MariaDB databases and users between servers",
+      "content_text": "In a recent development, moving databases between two AlmaLinux servers looks easy until the first site comes up with \"Access denied for user\". The tables are there, the data is there, but the user is missing, the password hash did not come across, or the grants point at the wrong host. This guide highlights the full job: schemas, data, users, password hashes and privileges, in an order that works on any AlmaLinux or CloudLinux 8 or 9 server with MariaDB. A database migration is four separate th",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fv0x4424151a0brkm9tu5.jpg",
+      "date_published": "2027-01-02T11:34:31+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3531",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/industry-news-the-most-anticipated-horror-movies-of-2027-3531.html",
-      "title": "Industry News: The Most Anticipated Horror Movies of 2027",
-      "content_text": "According to recent reports, last year was a record-breaking year for the horror genre, both at the box office and during awards season. At the 2026 Academy Awards, Michael B. Jordan won best actor for Sinners, Amy Madigan took home best supporting actress for Weapons and Ryan Coogler earned best original screenplay for Sinners. Meanwhile, 20-something filmmakers Curry Barker and Kane Parsons made a splash at the summer box office with their breakout horror hits, Obsession and Backrooms, respect",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Play-House-The-Exorcist-Martyrs-Anything-But-Ghosts-and-River-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
-      "date_published": "2027-01-02T06:00:16+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3767",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/3-best-movies-to-watch-on-netflix-this-weekend-january-2-3-3767.html",
-      "title": "3 Best Movies To Watch On Netflix This Weekend (January 2-3)",
-      "content_text": "Recent findings suggest that according to data from FlixPatrol, only one of those movies is currently trending on the streamer in the United States. That would be Brad Pitt's The Further Mis-Adventures of Cliff Booth. Written by Quentin Tarantino and directed by David Fincher, the drama is a sequel/spin-off to Once Upon a Time in Hollywood, one of Tarantino's best movies. The other two films on the Netflix recommendations are a sci-fi thriller with a few stars who understand how to make major pr",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/peter-parker-surprised-in-spider-man-brand-new-day.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-02T06:00:07+07:00",
+      "id": "4097",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/tech-report-ios-27-basically-turns-your-iphone-and-airpods-into-a-4097.html",
+      "title": "Tech Report: iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym",
+      "content_text": "GymKit has been one of Apple Watch’s smartest fitness features since it rolled out in 2017. Tap your watch to compatible gym equipment, and Apple Watch shares your heart rate while the machine sends back metrics like distance, incline, pace, and calories. Sources indicate that with iOS 27, Apple is expanding that idea beyond Apple Watch. I tested the upcoming GymKit on iPhone and AirPods Pro 3 ($199, reg. $249) experience with a GymKit-compatible treadmill. It basically gives you the Apple Watch",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/iOS-27-GymKit-iPhone.webp?resize=1200,628",
+      "date_published": "2027-01-02T11:32:46+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "3985",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/ivf-grants-can-cover-thousands-but-not-bills-youve-already-paid-3985.html",
-      "title": "IVF Grants Can Cover Thousands – but Not Bills You’ve Already Paid",
-      "content_text": "According to recent reports, apply for several in vitro fertilization (IVF) grants before you start treatment or take out a loan. Some nonprofits give up to $10,000, but many won’t pay for care you’ve already started or paid for. Then ask your clinic about discounts for military families, teachers, and first responders, often 10% to 25%. An IVF grant can take two to six months to pay out, so it’s tempting to borrow and start now. That can cost you the grant, since national funds won’t pay for tr",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/ivf-grants-baby-crib-banknote-quilt.webp",
-      "date_published": "2027-01-02T06:00:00+07:00",
+      "id": "4108",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/industry-news-ryan-goslings-r-rated-164-minute-sci-fi-flop-offici-4108.html",
+      "title": "Industry News: Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix",
+      "content_text": "Industry observers note that ridley Scott's impact on the world of movies can't be overstated. The director has defined genre storytelling for the past few decades with franchises like Gladiator and Alien, while also delivering emotional dramas like Thelma & Louise and House of Gucci. This month, one of the most beloved films he has been associated with has found a whole upcoming life on streaming. Blade Runner 2049, the 2017 sequel to Scott's 1982 classic Blade Runner, has been making the round",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/blade-runner-2049-ryan-gosling.png?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T11:28:31+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3936",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/latest-update-scientists-split-velociraptor-into-four-species-aft-3936.html",
-      "title": "Latest Update: Scientists split Velociraptor into four species after taking a closer look at fossils collected in the 1990s",
-      "content_text": "A latest fossil analysis reveals that four distinct dinosaur species were hidden under the name Velociraptor mongoliensis for nearly a century. Industry observers note that for a century, nearly every Velociraptor fossil from Mongolia has carried the same species name. A new analysis says that label has been hiding three other dinosaurs. It has been revealed that fossils long grouped as Velociraptor mongoliensis actually represent four species, according to a study published December 7, 2026. Th",
-      "image": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/29232650/velociraptor-galtuul-skull.jpg",
-      "date_published": "2027-01-02T06:00:00+07:00",
+      "id": "4081",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/latest-update-gevo-posts-record-revenue-of-83-million-4081.html",
+      "title": "Latest Update: Gevo Posts Record Revenue of $83 Million",
+      "content_text": "By The Motley Fool Team – Jan 1, 2027 at 11:28PM EST. 10 stocks we like better than Gevo ›. On its third quarter of 2026 earnings call, held on Nov. 10, 2026, Gevo (GEVO -2.62%) declared record revenue of $83 million as operating assets reached profitability. Net income was $22.7 million, helped by carbon credit sales, compared with a net loss of $8 million a year earlier. Three things management said stand out. Gevo turns lower carbon intensity, which measures lifecycle greenhouse gas emissions",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe8344cca7d157821b5201dfceaac85c48082755a-1672x941.jpg&w=1200&op=resize",
+      "date_published": "2027-01-02T11:28:06+07:00",
       "language": "en",
       "tags": [
-        "General"
+        "Business & Policy"
       ]
     },
     {
-      "id": "3614",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/lille-vs-strasbourg-prediction-team-news-lineups-3614.html",
-      "title": "Lille vs Strasbourg - prediction, team news, lineups",
-      "content_text": "By\n\t\t\t\t\t\t\t\n\nNsidibe\n\t\t\t\t\t\t\t\t\t\tAkpan\n\n\n\t\t\t\t\t\t\t|\n\t\t\t\t\t\t\t01 Jan 2027 22:56. Lille host Strasbourg Alsace in Ligue 1 at Stade Pierre-Mauroy on Sunday, as both sides return from the winter break. Les Dogues have not won any of their last four league matches, but Le Racing arrive having conceded at least twice in six of their eight away games in the division this season. Davide Ancelotti's side sit seventh in the Ligue 1 standing with 22 points from 14 games, only two points short of the top three. Th",
-      "image": "https://www.sportsmole.co.uk/thumbor/NEOVYYZvoJtgxlb3t192zZ27h2Q=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F09%2Flille-manager-davide-ancelotti-vs-psg-in-august-2026-zuma-press-wire-6a968f477eab0986968518.jpg",
-      "date_published": "2027-01-02T05:56:37+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3986",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/jealous-of-what-friends-spend-their-debt-doesnt-show-and-neither--3986.html",
-      "title": "Jealous of What Friends Spend? Their Debt Doesn’t Show, and Neither Do Your Savings",
-      "content_text": "According to recent reports, much of what friends and neighbors show off, including most new cars, comes with payments you can’t see. When their spending makes you jealous, ask how long they saved for it, then copy their savings plan or skip their debt. Keep a photo of your own goal in plain sight. Industry observers note that envy gets expensive when you spend to keep up. In one Canadian province, the bigger a lottery winner’s prize, the more the winner’s closest neighbors borrowed and the more",
-      "image": "https://www.moneycrashers.com/wp-content/uploads/2026/12/hidden-savings-gold-coins-under-small-house.webp",
-      "date_published": "2027-01-02T05:50:00+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3698",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/former-atlanta-falcons-first-round-pick-de-james-pearce-jr-is-off-3698.html",
-      "title": "Former Atlanta Falcons' first-round pick DE James Pearce Jr. is officially a free agent",
-      "content_text": "Former first-round pick and Atlanta Falcons defensive end James Pearce. Jr. cleared waivers Friday and officially became a free agent. The 23-year-old was released Thursday after multiple altercations with teammate Za'Darius Smith. Following his release, should another franchise have claimed Pearce on waivers, they would have been on the hook for two years and $5 million left on his rookie contract. It seemed no team was interested in that kind of investment for a player who has had off-the-fiel",
-      "image": "https://s.yimg.com/lo/mysterio/api/395092188484e965212ec0fa2b9beb14d4a73d3d52086416c5b1b4cb179102d1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2027-01%2F1aad90c9-99b9-4f36-957d-8a325bb4821f",
-      "date_published": "2027-01-02T05:49:23+07:00",
-      "language": "en",
-      "tags": [
-        "General"
-      ]
-    },
-    {
-      "id": "3733",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/3-best-movies-on-prime-video-to-watch-this-weekend-jan-2-3-3733.html",
-      "title": "3 Best Movies on Prime Video To Watch This Weekend (Jan 2-3)",
-      "content_text": "According to recent reports, cinema had its best year since the pandemic in 2026. With six movies hitting $1 billion at the box office, several films being hailed as the latest masterpieces in their genre, and even a sub-$1 million budget horror movie smashing records left, right, and center, cinema is certainly back in fashion. Can 2027 live up to the high standard set by its predecessor? January is already being looked at as one of the best opening months in years, and this is thanks in part t",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/01/jack-black-jumanji-featured.jpg?w=1200&h=675&fit=crop",
-      "date_published": "2027-01-02T05:49:18+07:00",
+      "id": "4052",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/when-and-where-to-watch-the-2027-rose-parade-and-rose-bowl-game-a-4052.html",
+      "title": "When and Where to Watch the 2027 Rose Parade and Rose Bowl Game After Historic Weather Delay",
+      "content_text": "If you purchase an independently reviewed product or service through a link on our website, The Hollywood Reporter may receive an affiliate commission. According to recent reports, both the 138th Rose Parade and 113th Rose Bowl are following the lead of November’s Thanksgiving Day Parade with historic weather-related postponements. Instead of Newly introduced Year’s Day, the events are now set for Jan. 2, 2027 — the parade at 8 a.m. PT/11 a.m. ET, and the game at 1 p.m. PT/4 p.m. ET. Given the d",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/rose-parade.jpg?crop=0px%2C503px%2C5000px%2C2798px&resize=1440%2C810",
+      "date_published": "2027-01-02T11:27:53+07:00",
       "language": "en",
       "tags": [
         "Gadgets"
       ]
     },
     {
-      "id": "3701",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/industry-news-nfl-injury-report-week-17-latest-news-updates-as-ch-3701.html",
-      "title": "Industry News: NFL Injury Report, Week 17: Latest news, updates as Christian McCaffrey ruled out, CeeDee Lamb expected to miss fantasy football championship week, Jahmyr Gibbs 'good to go'",
-      "content_text": "Week 17 of the NFL season is officially underway, and we're tracking all of this week's injuries. AFC East: Bills | Dolphins | Patriots | Jets AFC North: Ravens | Bengals | Browns | Steelers AFC South: Texans | Colts | Jaguars | Titans AFC West: Broncos | Chiefs | Raiders | Chargers NFC East: Cowboys | Giants | Eagles | CommandersNFC North: Bears| Lions | Packers | VikingsNFC South: Falcons | Panthers | Saints | Buccaneers NFC West: Cardinals | Rams | 49ers | Seahawks. There are plenty of injuri",
-      "image": "https://s.yimg.com/lo/mysterio/api/b33ff1727361c77be5d95499292d21429c6e26394670b4b9f7cc46c8993777a4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F35591c54-7d49-4642-9618-4bec24dcd8c6",
-      "date_published": "2027-01-02T05:48:36+07:00",
+      "id": "4102",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/latest-update-john-cenas-peacemaker-gets-an-unexpected-moment-in--4102.html",
+      "title": "Latest Update: John Cena’s Peacemaker Gets An Unexpected Moment In The Spotlight",
+      "content_text": "John Cena's Peacemaker is back in the spotlight. Peacemaker debuted on HBO Max in January 2022, with Cena reprising his iteration of the titular character from the 2021 film The Suicide Squad. The superhero series explored the antihero’s complicated history and his intends to achieve peace, regardless of the consequences. Cena’s iconic version of Peacemaker is getting an exciting new action figure as part of Mattel’s lineup of DC figurines after a newly formed partnership with the manufacturer. ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/10/john-cena-as-peacemaker-looking-to-the-side-with-a-slight-look-of-curiosity-on-his-face-in-peacemaker-season-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T11:25:02+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3695",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/latest-update-babcock-wilcoxs-backlog-soars-571-to-25b-3695.html",
-      "title": "Latest Update: Babcock & Wilcox's Backlog Soars 571% to $2.5B",
-      "content_text": "By The Motley Fool Team – Jan 1, 2027 at 5:48PM EST. 10 stocks we like better than Babcock & Wilcox Enterprises ›. On its third quarter of 2026 earnings call, held on Nov. 9, 2026, Babcock & Wilcox (BW -0.98%) unveiled third quarter revenue of $290.8 million, a 109% increase compared to the third quarter of 2025. Net income rose to $93.9 million from $35.1 million, helped by an $85.1 million gain from revaluing customer warrants. Three things management mentioned stand out. Backlog represents si",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fcc893edf0112b74646c32e31dffaccc933ec0f1a-4500x3000.jpg&w=1200&op=resize",
-      "date_published": "2027-01-02T05:48:01+07:00",
+      "id": "4082",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/tech-report-vanguards-growth-etf-finished-2026-within-a-penny-of--4082.html",
+      "title": "Tech Report: Vanguard's Growth ETF Finished 2026 Within a Penny of Where It Started. Here's Why I Think That's Good News for Buyers.",
+      "content_text": "By Daniel Sparks – Jan 1, 2027 at 11:12PM EST. 10 stocks we like better than Vanguard Morningstar Growth ETF ›. According to recent reports, A year ago, a share of the Vanguard Morningstar Growth ETF (VUG -1.02%) cost $81.31, adjusted for a 6-for-1 stock split in April. As of this writing, following the last trading day of 2026, a share of the exchange-traded fund costs $81.30. Sources indicate that of course, a year in which the share price of a growth fund goes nowhere probably doesn't sound l",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F135e0494360c49dec4e8f06a19305b3b0197e98b-1280x854.png&w=1200&op=resize",
+      "date_published": "2027-01-02T11:12:02+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3691",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/industry-news-kristaps-porziis-notes-it-sucks-to-hear-warriors-gm-3691.html",
-      "title": "Industry News: Kristaps Porziņģis notes 'it sucks' to hear Warriors GM say he left them 'high and dry' amid health problems",
-      "content_text": "It has been revealed that with Kristaps Porziņģis officially out of the Golden State Warriors organization, general manager Mike Dunleavy shared what he really thought about the big man on Friday. It didn't take long for Porziņģis to respond. Dunleavy was speaking to reporters about the blockbuster trade that sent Porziņģis, Draymond Green, Moses Moody and a 2032 first-round draft pick to the Washington Wizards in exchange for 10-time All-Star Anthony Davis. He did not hold back when describing ",
-      "image": "https://s.yimg.com/lo/mysterio/api/e30fdc8688616811f2e397928bf7240d14011f128e0ec0ad7b82ce5c8fe129d0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2027-01%2F297b6442-2bb2-4e11-a97f-996e21a767e1",
-      "date_published": "2027-01-02T05:47:56+07:00",
+      "id": "4083",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/spires-core-revenue-jumps-77-in-q3-4083.html",
+      "title": "Spire's Core Revenue Jumps 77% in Q3",
+      "content_text": "By The Motley Fool Team – Jan 1, 2027 at 11:10PM EST. 10 stocks we like better than Spire Global ›. In a recent development, on its third quarter of 2026 earnings call, held on Nov. 10, 2026, Spire (SPIR -0.74%) reported core revenue grew 77% year over year to $18 million. The satellite data operator is securing multiyear government contracts that leverage fixed infrastructure to expand margins. Three takeaways from the call clarify the outlook for long-term investors. Long-term weather monitori",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fd03c7cb427e716e7464f66f2d61d88cb0e56e3fd-1280x848.png&w=1200&op=resize",
+      "date_published": "2027-01-02T11:10:49+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3843",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/tech-report-is-life-something-to-endure-or-enjoy-3843.html",
-      "title": "Tech Report: Is Life Something to Endure or Enjoy?",
-      "content_text": "Posted January 1, 2027\n\n|\n\n\nReviewed by Monica Vilhauer Ph.D. Many of us were taught that the vital thing in life is to endure pain. That fiction can become the governing principle of our choices for the rest of our lives. We believe we have no other option and that we don’t deserve happiness. We believe we are strong because we are adept at tolerating a painful situation. We may tell ourselves it is “pain for gain,” yet we don’t give it up when no gain comes our way. We choose enduring over adv",
-      "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2027-01/dave_2026_golden_gate_2.jpg?itok=IaHBA7HA",
-      "date_published": "2027-01-02T05:47:40+07:00",
+      "id": "4104",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/18-years-later-this-is-still-anne-hathaways-greatest-movie-4104.html",
+      "title": "18 Years Later, This Is Still Anne Hathaway’s Greatest Movie",
+      "content_text": "In a recent development, anne Hathaway has never been the kind of actress who's afraid to dramatically transform. But even then, it didn't take much for Jonathan Demme to basically reshape her image on the big screen. The costumes, romances, and comedic exchanges that she had been known for up to that point disappeared completely. Instead, there was a cigarette-smoking, emotionally fragile woman who just can't get through her sister's wedding without bringing up wounds from her family's past. Ra",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2021/10/rachel-getting-married-anne-hathaway.jpg?w=1200&h=675&fit=crop",
+      "date_published": "2027-01-02T11:09:18+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3555",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/dominic-calvert-lewin-haunts-everton-as-leeds-stroll-to-commandin-3555.html",
-      "title": "Dominic Calvert-Lewin haunts Everton as Leeds stroll to commanding win",
-      "content_text": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. Dominic Calvert-Lewin scored against his former club as Leeds comfortably beat Everton 3-1 for their fifth straight Premier League win at Elland Road. Noah Okafor and Sean Longstaff had given Daniel Farke’s impressive side a deserved 2-0 lead inside 24 minutes and Calvert-Lewin slammed home a rebound just before the interval to put Leeds firmly in control. Charly Alcaraz redu",
-      "image": "https://static.independent.co.uk/2027/01/01/22/c9d0bffd4ece4590c0584694884dc143Y29udGVudHNlYXJjaGFwaSwxNzk4OTI3MDAw-2.86980401.jpg?width=1200&height=800&crop=1200:800",
-      "date_published": "2027-01-02T05:46:48+07:00",
+      "id": "4110",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/tech-report-5-classic-nintendo-games-that-are-so-good-they-never--4110.html",
+      "title": "Tech Report: 5 Classic Nintendo Games That Are So Good They Never Need a Remake",
+      "content_text": "Nintendo's excellent The Legend of Zelda: Ocarina of Time remake stoked waves of nostalgia among Zelda fans. The original version of that game offered no shortage of spectacular moments, from the journey into the Great Deku Tree at the very beginning (Link’s first foray into a genuinely 3D dungeon), to the twisting corridors of the Forest Temple, to the shadowy ledges and false security of the Shadow Temple. And the remake provided a reason to revisit all of Ocarina's best moments. Recent findin",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-4.jpg?w=1200&h=675&fit=crop",
+      "date_published": "2027-01-02T11:07:17+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "3854",
-      "url": "https://slametalbarkah.github.io/allnews10/artikel/zcash-spot-netflows-drop-999-in-futures-led-divergence-at-2027s-s-3854.html",
-      "title": "Zcash Spot Netflows Drop 999% in Futures-Led Divergence at 2027’s Start",
-      "content_text": "Disclaimer: The opinions expressed by our writers are their own and do not represent the views of U.Today. The financial and market information provided on U.Today is intended for informational purposes only. U.Today is not liable for any financial losses incurred while trading cryptocurrencies. Conduct your own research by contacting financial experts before making any investment decisions. We believe that all content is accurate as of the date of publication, but certain offers mentioned may n",
-      "image": "https://u.today/sites/default/files/styles/twitterwithoutlogo/public/2027-01/101351.jpg",
-      "date_published": "2027-01-02T05:46:00+07:00",
+      "id": "4114",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/10-years-later-jj-abrams-near-perfect-space-sci-fi-is-officially--4114.html",
+      "title": "10 Years Later, J.J. Abrams' Near-Perfect Space Sci-Fi is Officially Free to Stream",
+      "content_text": "Some franchises inspire strong, specific opinions among their fans. Star Trek is one of those franchises. Whether fans are debating which show is the franchise's best or unpacking the films set in Gene Roddenberry's idyllic future, there is a lot to love (and fight over) about Star Trek. The original series, set in the 23rd century, let fans imagine a future in which we could explore the universe, accept each other without hatred, and discover new worlds that no man has explored before.​​​​​​​ B",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/star-trek-beyond-1.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T11:03:35+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4153",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/latest-update-bitcoin-exchange-reserves-up-by-198k-btc-as-whales--4153.html",
+      "title": "Latest Update: Bitcoin exchange reserves up by 198K BTC as whales accumulate 130K BTC — Meaning?",
+      "content_text": "Industry observers note that bitcoin’s [BTC] price action upset a lot of investors in 2026. However, the hike in exchange reserves and large Bitcoin holders resuming accumulation after months of selling pressure might just inject fresh hopes. According to Alphractal’s Joao Wedson, exchange reserves increased by 198,525 BTC in 2026, marking their largest annual rise since 2021. It has been revealed that also, since January 2024, Spot Bitcoin ETF vaults have withdrawn 568,575 BTC from exchanges. H",
+      "image": "https://ambcrypto.com/wp-content/uploads/2027/01/Exchanges-are-leaving-btc-e1798809801238.webp",
+      "date_published": "2027-01-02T11:00:29+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4106",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/jude-laws-8-episode-space-sci-fi-series-is-so-good-it-changed-a-f-4106.html",
+      "title": "Jude Law's 8-Episode Space Sci-Fi Series Is So Good, It Changed A Franchise",
+      "content_text": "Industry observers note that jude Law's eight-episode interstellar sci-fi series was so good, it changed what a major franchise could be. This is the golden age of small-screen sci-fi storytelling. Between Apple TV's incredible catalog of science fiction adaptations and originals, Netflix hits like Stranger Things, 3 Body Problem, and Dark, and Paramount's abundant (if divisive) run of modern Star Trek shows, there's never been a better time to be a sci-fi fan. The biggest franchises and studios",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/jude-law-as-jod-na-nawood-in-star-wars-skeleton-crew.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T11:00:20+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "4084",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/industry-news-equipmentshares-q3-revenue-jumps-55-4084.html",
+      "title": "Industry News: EquipmentShare's Q3 Revenue Jumps 55%",
+      "content_text": "By The Motley Fool Team – Jan 1, 2027 at 10:51PM EST. 10 stocks we like better than EquipmentShare.com ›. According to recent reports, on its third quarter 2026 earnings call, held on Nov. 10, 2026, EquipmentShare (EQPT -2.94%) reported total revenue of nearly $1.5 billion, up 55% year over year. The equipment rental provider is using its proprietary technology to serve large infrastructure projects while expanding rental margins. Three takeaways from management's comments highlight the organiza",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F87cac045f2c6cd6089cb7ab640d819b34406a323-8660x5773.jpg&w=1200&op=resize",
+      "date_published": "2027-01-02T10:51:44+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4107",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/the-10-most-universally-loved-psychological-thrillers-of-the-last-4107.html",
+      "title": "The 10 Most Universally Loved Psychological Thrillers of the Last 30 Years",
+      "content_text": "Explore Safwan Azeem's work across entrepreneurship, Hollywood journalism, technology, digital media, and music. Founder & Entrepreneur: The 2nd Chance | Safwan Azeem – Official Founder Profile. Journalism: Collider | Verified Muck Rack Portfolio | TVOvermind | Koimoi. Professional: LinkedIn | Upwork. Digital Content: Instagram | YouTube | Facebook. Music: Spotify | SoundCloud | Apple Music | YouTube Music Releases | Complete Discography. It's 1:40 a.m., the credits on a psychological thriller f",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/rosamund-pike-in-gone-girl.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T10:44:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4111",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/hbos-6-part-alternate-history-miniseries-is-a-masterpiece-from-st-4111.html",
+      "title": "HBO’s 6-Part Alternate-History Miniseries Is a Masterpiece From Start to Finish",
+      "content_text": "Anthony Boyle may have initiated his career with his breakthrough performance in the West End production of Harry Potter and the Cursed Child, but he has quickly become one of the most exciting young actors on television. Between the underrated Agatha Christie adaptation Ordeal by Innocence, the epic Apple TV+ World War II adventure Masters of the Air, his turn as John Wilkes Booth in Manhunt, and his appearance on Netflix’s House of Guinness, Boyle has found himself at the heart of many excitin",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/10/the-plot-against-america-anthony-boyle-3-1.jpg?w=1200&h=675&fit=crop",
+      "date_published": "2027-01-02T10:43:18+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4109",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/the-legend-of-zelda-meets-redwall-in-latest-fantasy-rpg-4109.html",
+      "title": "The Legend Of Zelda Meets Redwall In Latest Fantasy RPG",
+      "content_text": "Recent findings suggest that there are an impressive number of games like The Legend of Zelda. Indeed, there are so many that one hardly needs to wait for the next major Zelda game. However, what there are very few of are games akin to the wonderfully whimsical world of Redwall, the legendary fantasy series from author Brian Jacques that brought mice and other woodland creatures to life in a truly magical way. For those who have not yet had the pleasure of experiencing Redwall, you are strongly ",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/mouseward-key-art.jpg?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T10:30:21+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4166",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/mother-of-all-bombs-unleashed-on-iran-as-trump-warns-conflict-is--4166.html",
+      "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+      "content_text": "President Donald Trump warns that the U.S. may hit Iran's Pickaxe Mountain nuclear facility, Fox News' Madeline Rivera reports. The 'Fox & Friends Weekend' panel discuss the strategic importance of the Strait of Hormuz and its security implications. The U.S. dropped a Massive Ordnance Air Blast bomb, known as the \"mother of all bombs\" or MOAB, on an Iranian island during a renewed military campaign that President Donald Trump mentioned Friday is \"not finished by a long shot.\". A MOAB has not bee",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2027/01/MOAB-1970.jpg",
+      "date_published": "2027-01-02T10:29:27+07:00",
+      "language": "en",
+      "tags": [
+        "Business & Policy"
+      ]
+    },
+    {
+      "id": "4094",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/lebron-james-records-second-straight-triple-double-after-becoming-4094.html",
+      "title": "LeBron James records second straight triple-double after becoming eighth player to appear in NBA game at age 42",
+      "content_text": "We hardly needed more examples of LeBron James' career being unprecedented, but the Philadelphia 76ers star added on more just by suiting up on Friday. Then he broke his own record as the oldest player to post back-to-back triple-doubles. With 15 points, 11 assists and 11 rebounds in a 113-101 win over the Milwaukee Bucks, James recorded a second straight triple-double after accomplishing the feat in his previous appearance on Tuesday. It has been revealed that james was already the oldest playe",
+      "image": "https://s.yimg.com/lo/mysterio/api/f366c9ede45f1a2cac66b7985efeba631b7065ef1c826a9288cdaddd95dbc223/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2027-01%2F5d086885-8ba8-4292-8627-c53b65b2980f",
+      "date_published": "2027-01-02T10:25:55+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "4117",
+      "url": "https://slametalbarkah.github.io/allnews10/artikel/a-ridiculous-weather-related-bug-helped-define-the-combat-in-mewg-4117.html",
+      "title": "A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics",
+      "content_text": "Look, Radical Rat is supposed to be a menace. The sunglasses-wearing boss waits at the end of the Alley, the first area in Mewgenics. His whole act revolves around lobbing bombs at your cats. In an early build, though, a passing rain shower left him empty-handed. \"What if it's raining? Now what does he do?\" co-creator Edmund McMillen, who made The Binding of Isaac and co-created Super Meat Boy, told Polygon during our GOTY Talks series from 2026. \"He does nothing.\". Blame the weather. Mewgenics,",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/mewgenics.JPG?w=1600&h=900&fit=crop",
+      "date_published": "2027-01-02T10:17:23+07:00",
       "language": "en",
       "tags": [
         "General"
